@@ -1,0 +1,33 @@
+[0.111s] Invoking command in '/home/sunrise/CAR_WS/build/openslam_gmapping': /usr/bin/cmake /home/sunrise/CAR_WS/src/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/openslam_gmapping
+[3.035s] -- The C compiler identification is GNU 11.2.0
+[3.038s] -- The CXX compiler identification is GNU 11.2.0
+[3.039s] -- Detecting C compiler ABI info
+[3.040s] -- Detecting C compiler ABI info - done
+[3.041s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.041s] -- Detecting C compile features
+[3.042s] -- Detecting C compile features - done
+[3.044s] -- Detecting CXX compiler ABI info
+[3.047s] -- Detecting CXX compiler ABI info - done
+[3.048s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.051s] -- Detecting CXX compile features
+[3.052s] -- Detecting CXX compile features - done
+[3.054s] -- Configuring incomplete, errors occurred!
+[3.055s] See also "/home/sunrise/CAR_WS/build/openslam_gmapping/CMakeFiles/CMakeOutput.log".
+[3.056s] [31mCMake Error at CMakeLists.txt:19 (find_package):
+[3.057s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[3.058s]   has asked CMake to find a package configuration file provided by
+[3.059s]   "ament_cmake", but CMake did not find one.
+[3.060s] 
+[3.065s]   Could not find a package configuration file provided by "ament_cmake" with
+[3.068s]   any of the following names:
+[3.071s] 
+[3.081s]     ament_cmakeConfig.cmake
+[3.083s]     ament_cmake-config.cmake
+[3.092s] 
+[3.093s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[3.095s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[3.096s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[3.099s]   has been installed.
+[3.102s] 
+[3.106s] [0m
+[3.133s] Invoked command in '/home/sunrise/CAR_WS/build/openslam_gmapping' returned '1': /usr/bin/cmake /home/sunrise/CAR_WS/src/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/openslam_gmapping

@@ -1,0 +1,33 @@
+[0.113s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs
+[2.937s] [31mCMake Error at CMakeLists.txt:9 (find_package):
+[2.940s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[2.946s]   has asked CMake to find a package configuration file provided by
+[2.949s]   "ament_cmake", but CMake did not find one.
+[2.952s] 
+[2.954s]   Could not find a package configuration file provided by "ament_cmake" with
+[2.956s]   any of the following names:
+[2.958s] 
+[2.960s]     ament_cmakeConfig.cmake
+[2.963s]     ament_cmake-config.cmake
+[2.968s] 
+[2.972s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[2.978s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[2.979s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[2.982s]   has been installed.
+[2.985s] 
+[2.986s] [0m
+[2.992s] -- The C compiler identification is GNU 11.2.0
+[2.993s] -- The CXX compiler identification is GNU 11.2.0
+[2.996s] -- Detecting C compiler ABI info
+[3.003s] -- Detecting C compiler ABI info - done
+[3.011s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.014s] -- Detecting C compile features
+[3.018s] -- Detecting C compile features - done
+[3.020s] -- Detecting CXX compiler ABI info
+[3.028s] -- Detecting CXX compiler ABI info - done
+[3.036s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.039s] -- Detecting CXX compile features
+[3.044s] -- Detecting CXX compile features - done
+[3.051s] -- Configuring incomplete, errors occurred!
+[3.055s] See also "/home/sunrise/CAR_WS/build/astra_camera_msgs/CMakeFiles/CMakeOutput.log".
+[3.160s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '1': /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs

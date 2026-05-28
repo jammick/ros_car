@@ -1,0 +1,27 @@
+[1.685s] Invoking command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/rf2o_laser_odometry -- -j8 -l8
+[3.228s] [35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry[0m
+[3.229s] [35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[3.229s] [ 40%] Built target rf2o_laser_odometry
+[3.229s] [100%] Built target rf2o_laser_odometry_node
+[3.286s] Invoked command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/rf2o_laser_odometry -- -j8 -l8
+[3.296s] Invoking command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/rf2o_laser_odometry
+[3.784s] -- Install configuration: ""
+[3.785s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+[3.785s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch
+[3.788s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[3.788s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry
+[3.789s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry
+[3.791s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh
+[3.791s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv
+[3.793s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh
+[3.795s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv
+[3.803s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash
+[3.806s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh
+[3.807s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh
+[3.809s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv
+[3.812s] -- Installing: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv
+[3.814s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry
+[3.817s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake
+[3.818s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake
+[3.820s] -- Up-to-date: /home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml
+[3.953s] Invoked command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/rf2o_laser_odometry

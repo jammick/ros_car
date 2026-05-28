@@ -1,0 +1,26 @@
+[9.497s] Invoking command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --single-version-externally-managed install_data
+[13.219s] running egg_info
+[13.608s] writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO
+[13.615s] writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt
+[13.628s] writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt
+[13.633s] writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt
+[13.637s] writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt
+[14.287s] reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'
+[14.300s] writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'
+[14.303s] running build
+[14.305s] running build_py
+[14.311s] copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl
+[14.312s] copying yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl
+[14.312s] running install
+[14.353s] running install_lib
+[14.555s] running install_data
+[14.562s] copying launch/all_sensors.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch
+[14.563s] copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch
+[14.564s] copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages
+[14.569s] running install_egg_info
+[14.775s] removing '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info' (and everything under it)
+[14.785s] Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info
+[14.798s] running install_scripts
+[16.349s] Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl
+[16.356s] writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'
+[16.687s] Invoked command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl' returned '0': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --single-version-externally-managed install_data

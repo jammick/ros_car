@@ -1,0 +1,1 @@
+Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': /usr/bin/cmake /home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/ydlidar_ros2_driver

@@ -1,0 +1,145 @@
+[0.077s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera': CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/home/sunrise/CAR_WS/install/ydlidar_ros2_driver:/home/sunrise/CAR_WS/install/slam_gmapping:/home/sunrise/CAR_WS/install/rf2o_laser_odometry:/home/sunrise/CAR_WS/install/openslam_gmapping:/home/sunrise/CAR_WS/install/yahboomcar_ctrl:/home/sunrise/CAR_WS/install/r3plus_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/home/sunrise/CAR_WS/install/openslam_gmapping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera -- -j8 -l8
+[0.531s] [35m[1mConsolidate compiler generated dependencies of target astra_camera[0m
+[1.057s] [  5%] [32mBuilding CXX object CMakeFiles/astra_camera.dir/src/point_cloud_proc/point_cloud_xyzrgb.cpp.o[0m
+[1.086s] [ 10%] [32mBuilding CXX object CMakeFiles/astra_camera.dir/src/uvc_camera_driver.cpp.o[0m
+[179.069s] [ 15%] [32m[1mLinking CXX shared library libastra_camera.so[0m
+[186.163s] [ 68%] Built target astra_camera
+[186.262s] [ 84%] [32mBuilding CXX object CMakeFiles/clean_shm_node.dir/src/clean_up_shm_node.cpp.o[0m
+[186.263s] [ 84%] [32mBuilding CXX object CMakeFiles/list_devices_node.dir/src/list_devices_node.cpp.o[0m
+[186.263s] [ 84%] [32mBuilding CXX object CMakeFiles/astra_camera_node.dir/src/main.cpp.o[0m
+[188.813s] [ 89%] [32m[1mLinking CXX executable clean_shm_node[0m
+[202.349s] [ 89%] Built target clean_shm_node
+[210.753s] [ 94%] [32m[1mLinking CXX executable list_devices_node[0m
+[214.464s] [ 94%] Built target list_devices_node
+[258.397s] [100%] [32m[1mLinking CXX executable astra_camera_node[0m
+[262.880s] [100%] Built target astra_camera_node
+[262.942s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera' returned '0': CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/home/sunrise/CAR_WS/install/ydlidar_ros2_driver:/home/sunrise/CAR_WS/install/slam_gmapping:/home/sunrise/CAR_WS/install/rf2o_laser_odometry:/home/sunrise/CAR_WS/install/openslam_gmapping:/home/sunrise/CAR_WS/install/yahboomcar_ctrl:/home/sunrise/CAR_WS/install/r3plus_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/home/sunrise/CAR_WS/install/openslam_gmapping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera -- -j8 -l8
+[263.003s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera': CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/home/sunrise/CAR_WS/install/ydlidar_ros2_driver:/home/sunrise/CAR_WS/install/slam_gmapping:/home/sunrise/CAR_WS/install/rf2o_laser_odometry:/home/sunrise/CAR_WS/install/openslam_gmapping:/home/sunrise/CAR_WS/install/yahboomcar_ctrl:/home/sunrise/CAR_WS/install/r3plus_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/home/sunrise/CAR_WS/install/openslam_gmapping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera
+[263.039s] -- Install configuration: "Debug"
+[263.041s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib/libastra_camera.so
+[263.430s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera/lib/libastra_camera.so" to ""
+[263.430s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib/libOpenNI2.so
+[263.435s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2
+[263.435s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2/Drivers
+[263.436s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2/Drivers/liborbbec.so
+[263.447s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2/Drivers/orbbec.ini
+[263.448s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2/Drivers/OniFile.ini
+[263.449s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib//OpenNI2/Drivers/libOniFile.so
+[263.453s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/list_devices_node
+[263.459s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/list_devices_node" to ""
+[263.460s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/clean_shm_node
+[263.462s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/clean_shm_node" to ""
+[263.462s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/astra_camera_node
+[263.532s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera/lib/astra_camera/astra_camera_node" to ""
+[263.533s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include
+[263.533s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/magic_enum
+[263.534s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/magic_enum/magic_enum.hpp
+[263.535s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera
+[263.536s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/ros_param_backend.h
+[263.537s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/dynamic_params.h
+[263.537s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/utils.h
+[263.538s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/ob_context.h
+[263.539s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/ob_timer_filter.h
+[263.539s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/ob_camera_node.h
+[263.540s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/json.hpp
+[263.544s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/uvc_camera_driver.h
+[263.545s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/ob_camera_node_factory.h
+[263.546s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/types.h
+[263.546s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/point_cloud_proc
+[263.547s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyz.h
+[263.548s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyzrgb.h
+[263.549s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/point_cloud_proc/depth_traits.h
+[263.549s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_proc.h
+[263.550s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/astra_camera/constants.h
+[263.551s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2
+[263.551s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Android-Arm
+[263.552s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Android-Arm/OniPlatformAndroid-Arm.h
+[263.553s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OpenNI.h
+[263.553s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniProperties.h
+[263.554s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/PSLink.h
+[263.554s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/PS1080.h
+[263.555s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/KinectProperties.h
+[263.556s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniCEnums.h
+[263.556s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Win32
+[263.557s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Win32/OniPlatformWin32.h
+[263.557s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Linux-Arm
+[263.558s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Linux-Arm/OniPlatformLinux-Arm.h
+[263.558s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniPlatform.h
+[263.558s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/PrimeSense.h
+[263.559s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniCTypes.h
+[263.559s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist
+[263.560s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm
+[263.560s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/SimpleRead
+[263.561s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/NiViewer
+[263.561s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/PS1080Console
+[263.562s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/libDepthUtils.a
+[263.563s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI.ini
+[263.563s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2
+[263.564s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2/Drivers
+[263.564s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2/Drivers/liborbbec.so
+[263.573s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2/Drivers/orbbec.ini
+[263.573s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2/Drivers/OniFile.ini
+[263.574s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/OpenNI2/Drivers/libOniFile.so
+[263.576s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm/libOpenNI2.so
+[263.580s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64
+[263.580s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI.ini
+[263.581s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2
+[263.582s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2/Drivers
+[263.582s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2/Drivers/liborbbec.so
+[263.592s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2/Drivers/orbbec.ini
+[263.593s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2/Drivers/OniFile.ini
+[263.594s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/OpenNI2/Drivers/libOniFile.so
+[263.596s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/x64/libOpenNI2.so
+[263.601s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64
+[263.601s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/SimpleRead
+[263.602s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/NiViewer
+[263.605s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/PS1080Console
+[263.608s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/libDepthUtils.a
+[263.609s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI.ini
+[263.610s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2
+[263.610s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2/Drivers
+[263.611s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2/Drivers/liborbbec.so
+[263.620s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2/Drivers/orbbec.ini
+[263.621s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2/Drivers/OniFile.ini
+[263.621s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/OpenNI2/Drivers/libOniFile.so
+[263.625s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/openni2_redist/arm64/libOpenNI2.so
+[263.628s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/MacOSX
+[263.629s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/MacOSX/OniPlatformMacOSX.h
+[263.630s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniEnums.h
+[263.630s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniVersion.h
+[263.631s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/SonixCamera.h
+[263.631s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Linux-x86
+[263.632s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Linux-x86/OniPlatformLinux-x86.h
+[263.632s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Driver
+[263.633s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Driver/OniDriverAPI.h
+[263.633s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/Driver/OniDriverTypes.h
+[263.634s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/util.h
+[263.634s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniCProperties.h
+[263.635s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniTest.h
+[263.635s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/include/openni2/OniCAPI.h
+[263.636s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera//launch
+[263.636s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera//launch/astra.launch.xml
+[263.637s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera//launch/astra_pro.launch.xml
+[263.637s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera//launch/.gitkeep
+[263.638s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera//launch/list_devices.launch.xml
+[263.638s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/library_path.sh
+[263.639s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/library_path.dsv
+[263.640s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/ament_index/resource_index/package_run_dependencies/astra_camera
+[263.641s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/ament_index/resource_index/parent_prefix_path/astra_camera
+[263.642s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/ament_prefix_path.sh
+[263.643s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/ament_prefix_path.dsv
+[263.644s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/path.sh
+[263.645s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/environment/path.dsv
+[263.645s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/local_setup.bash
+[263.646s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/local_setup.sh
+[263.646s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/local_setup.zsh
+[263.647s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/local_setup.dsv
+[263.647s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.dsv
+[263.648s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/ament_index/resource_index/packages/astra_camera
+[263.649s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_include_directories-extras.cmake
+[263.649s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_libraries-extras.cmake
+[263.650s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_dependencies-extras.cmake
+[263.651s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig.cmake
+[263.651s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig-version.cmake
+[263.652s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.xml
+[263.663s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera' returned '0': CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/home/sunrise/CAR_WS/install/ydlidar_ros2_driver:/home/sunrise/CAR_WS/install/slam_gmapping:/home/sunrise/CAR_WS/install/rf2o_laser_odometry:/home/sunrise/CAR_WS/install/openslam_gmapping:/home/sunrise/CAR_WS/install/yahboomcar_ctrl:/home/sunrise/CAR_WS/install/r3plus_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/home/sunrise/CAR_WS/install/openslam_gmapping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera

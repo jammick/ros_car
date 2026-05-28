@@ -1,0 +1,223 @@
+[0.000000] (-) TimerEvent: {}
+[0.002861] (astra_camera_msgs) JobQueued: {'identifier': 'astra_camera_msgs', 'dependencies': OrderedDict()}
+[0.003646] (openslam_gmapping) JobQueued: {'identifier': 'openslam_gmapping', 'dependencies': OrderedDict()}
+[0.004427] (r3plus_bringup) JobQueued: {'identifier': 'r3plus_bringup', 'dependencies': OrderedDict()}
+[0.004685] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.004910] (yahboomcar_ctrl) JobQueued: {'identifier': 'yahboomcar_ctrl', 'dependencies': OrderedDict()}
+[0.005120] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.005351] (astra_camera) JobQueued: {'identifier': 'astra_camera', 'dependencies': OrderedDict([('astra_camera_msgs', '/home/sunrise/CAR_WS/install/astra_camera_msgs')])}
+[0.005560] (slam_gmapping) JobQueued: {'identifier': 'slam_gmapping', 'dependencies': OrderedDict([('openslam_gmapping', '/home/sunrise/CAR_WS/install/openslam_gmapping')])}
+[0.005744] (astra_camera_msgs) JobStarted: {'identifier': 'astra_camera_msgs'}
+[0.028932] (openslam_gmapping) JobStarted: {'identifier': 'openslam_gmapping'}
+[0.038125] (r3plus_bringup) JobStarted: {'identifier': 'r3plus_bringup'}
+[0.061033] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.069556] (yahboomcar_ctrl) JobStarted: {'identifier': 'yahboomcar_ctrl'}
+[0.087983] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[0.098731] (-) TimerEvent: {}
+[0.111774] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'cmake'}
+[0.114232] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/sunrise/CAR_WS/src/astra_camera_msgs', '-DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs'], 'cwd': '/home/sunrise/CAR_WS/build/astra_camera_msgs', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('SERVER_SCRIPT_PRODUCT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/product.json'), ('ARCH', 'aarch64'), ('SERVER_PACKAGE_NAME', 'Trae-linux-arm64-1155311451650_1.tar.gz'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.3.116 51669 22'), ('DISTRO_COMMIT', '78f9592999aa7de189380ea552dd24807440dbb6'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass.sh'), ('SERVER_LISTEN_FLAG', '--port=0'), ('MANAGER_LOGS_DIR', '/home/sunrise/.trae-server/manager-logs/1779923801733_489874'), ('SCRIPT_ID', '0c76007dbf92addb540f7ea8'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('BROWSER', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('OLDPWD', '/home/sunrise/CAR_WS'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('SERVER_APP_NAME', 'Trae'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5d24915-0c91-48fc-87b0-8b71453b1acb.sock'), ('OS_RELEASE_ID', 'ubuntu'), ('TRAE_RESOLVE_TYPE', 'ssh'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass-main.js'), ('SERVER_DOWNLOAD_PREFIX', 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/78f9592999aa7de189380ea552dd24807440dbb6/linux-debian10/'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/node'), ('NO_USE_FETCH', ''), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('SERVER_DIR', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TRAE_JWT_TOKEN_PATH', '/home/sunrise/.trae/trae-jwt-token'), ('LOGNAME', 'sunrise'), ('_', '/usr/bin/colcon'), ('TRAE_REMOTE_SKIP_REMOTE_CHECK', ''), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('DISTRO_VERSION', '1.107.1'), ('XDG_SESSION_ID', '4'), ('SERVER_INITIAL_EXTENSIONS', ''), ('EXTRACT_RETRY_COUNT', '0'), ('TRAE_DETECT_COUNTRY_CODE', ''), ('AHA_RUNTIME_DIR', '/home/sunrise/.trae-server/socks/20838/78f9592'), ('vscode_base_dir', '/home/sunrise/.trae-server'), ('PATH', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/remote-cli:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('PLATFORM', 'linux'), ('DISTRO_QUALITY', 'stable'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SERVER_SCRIPT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/index_trae.js'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-fe7feb85714abd87.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.trae-server/data/User/workspaceStorage/1355394486dbb9b1bc5e28e3c9dce9e7/ms-python.python/pythonrc.py'), ('SERVER_PIDFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.pid'), ('SERVER_LOGS_DIR', '/home/sunrise/.trae-server/logs'), ('TRAE_BRAND_NAME', 'Trae'), ('DOWNLOAD_RETRY_COUNT', '0'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f6a8551fc.sock'), ('TERM_PROGRAM', 'vscode'), ('SHELL', '/bin/bash'), ('SERVER_HOST', '127.0.0.1'), ('SERVER_LOGFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.log'), ('TRAE_STORE_REGION', 'SG'), ('DISTRO_VSCODIUM_RELEASE', ''), ('TMP_DIR', '/run/user/1000'), ('SERVER_TOKENFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.token'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('TRAE_REMOTE_EXTENSION_REGION', 'cn'), ('SERVER_EXTENSIONS_DIR', '/home/sunrise/.trae-server/extensions'), ('PWD', '/home/sunrise/CAR_WS/build/astra_camera_msgs'), ('SERVER_APP_VERSION', ''), ('TERM_PRODUCT', 'Trae'), ('SSH_CONNECTION', '192.168.3.116 51669 192.168.3.183 22'), ('SERVER_ARCH', 'arm64'), ('TRAE_DETECT_REGION', 'CN'), ('COLCON', '1'), ('SERVER_APP_QUALITY', 'stable'), ('SERVER_DATA_DIR', '/home/sunrise/.trae-server'), ('REMOTE_VERSION', '1155311451650_1')]), 'shell': False}
+[0.131586] (openslam_gmapping) JobProgress: {'identifier': 'openslam_gmapping', 'progress': 'cmake'}
+[0.134043] (openslam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '/home/sunrise/CAR_WS/src/openslam_gmapping', '-DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/openslam_gmapping'], 'cwd': '/home/sunrise/CAR_WS/build/openslam_gmapping', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('SERVER_SCRIPT_PRODUCT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/product.json'), ('ARCH', 'aarch64'), ('SERVER_PACKAGE_NAME', 'Trae-linux-arm64-1155311451650_1.tar.gz'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.3.116 51669 22'), ('DISTRO_COMMIT', '78f9592999aa7de189380ea552dd24807440dbb6'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass.sh'), ('SERVER_LISTEN_FLAG', '--port=0'), ('MANAGER_LOGS_DIR', '/home/sunrise/.trae-server/manager-logs/1779923801733_489874'), ('SCRIPT_ID', '0c76007dbf92addb540f7ea8'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('BROWSER', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('OLDPWD', '/home/sunrise/CAR_WS'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('SERVER_APP_NAME', 'Trae'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5d24915-0c91-48fc-87b0-8b71453b1acb.sock'), ('OS_RELEASE_ID', 'ubuntu'), ('TRAE_RESOLVE_TYPE', 'ssh'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass-main.js'), ('SERVER_DOWNLOAD_PREFIX', 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/78f9592999aa7de189380ea552dd24807440dbb6/linux-debian10/'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/node'), ('NO_USE_FETCH', ''), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('SERVER_DIR', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TRAE_JWT_TOKEN_PATH', '/home/sunrise/.trae/trae-jwt-token'), ('LOGNAME', 'sunrise'), ('_', '/usr/bin/colcon'), ('TRAE_REMOTE_SKIP_REMOTE_CHECK', ''), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('DISTRO_VERSION', '1.107.1'), ('XDG_SESSION_ID', '4'), ('SERVER_INITIAL_EXTENSIONS', ''), ('EXTRACT_RETRY_COUNT', '0'), ('TRAE_DETECT_COUNTRY_CODE', ''), ('AHA_RUNTIME_DIR', '/home/sunrise/.trae-server/socks/20838/78f9592'), ('vscode_base_dir', '/home/sunrise/.trae-server'), ('PATH', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/remote-cli:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('PLATFORM', 'linux'), ('DISTRO_QUALITY', 'stable'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SERVER_SCRIPT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/index_trae.js'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-fe7feb85714abd87.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.trae-server/data/User/workspaceStorage/1355394486dbb9b1bc5e28e3c9dce9e7/ms-python.python/pythonrc.py'), ('SERVER_PIDFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.pid'), ('SERVER_LOGS_DIR', '/home/sunrise/.trae-server/logs'), ('TRAE_BRAND_NAME', 'Trae'), ('DOWNLOAD_RETRY_COUNT', '0'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f6a8551fc.sock'), ('TERM_PROGRAM', 'vscode'), ('SHELL', '/bin/bash'), ('SERVER_HOST', '127.0.0.1'), ('SERVER_LOGFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.log'), ('TRAE_STORE_REGION', 'SG'), ('DISTRO_VSCODIUM_RELEASE', ''), ('TMP_DIR', '/run/user/1000'), ('SERVER_TOKENFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.token'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('TRAE_REMOTE_EXTENSION_REGION', 'cn'), ('SERVER_EXTENSIONS_DIR', '/home/sunrise/.trae-server/extensions'), ('PWD', '/home/sunrise/CAR_WS/build/openslam_gmapping'), ('SERVER_APP_VERSION', ''), ('TERM_PRODUCT', 'Trae'), ('SSH_CONNECTION', '192.168.3.116 51669 192.168.3.183 22'), ('SERVER_ARCH', 'arm64'), ('TRAE_DETECT_REGION', 'CN'), ('COLCON', '1'), ('SERVER_APP_QUALITY', 'stable'), ('SERVER_DATA_DIR', '/home/sunrise/.trae-server'), ('REMOTE_VERSION', '1155311451650_1')]), 'shell': False}
+[0.198942] (-) TimerEvent: {}
+[0.300046] (-) TimerEvent: {}
+[0.401296] (-) TimerEvent: {}
+[0.502406] (-) TimerEvent: {}
+[0.603571] (-) TimerEvent: {}
+[0.704663] (-) TimerEvent: {}
+[0.805894] (-) TimerEvent: {}
+[0.907214] (-) TimerEvent: {}
+[1.008365] (-) TimerEvent: {}
+[1.109505] (-) TimerEvent: {}
+[1.210708] (-) TimerEvent: {}
+[1.311873] (-) TimerEvent: {}
+[1.413059] (-) TimerEvent: {}
+[1.510214] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[1.513215] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '/home/sunrise/CAR_WS/src/rf2o_laser_odometry', '-DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/rf2o_laser_odometry'], 'cwd': '/home/sunrise/CAR_WS/build/rf2o_laser_odometry', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('SERVER_SCRIPT_PRODUCT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/product.json'), ('ARCH', 'aarch64'), ('SERVER_PACKAGE_NAME', 'Trae-linux-arm64-1155311451650_1.tar.gz'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.3.116 51669 22'), ('DISTRO_COMMIT', '78f9592999aa7de189380ea552dd24807440dbb6'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass.sh'), ('SERVER_LISTEN_FLAG', '--port=0'), ('MANAGER_LOGS_DIR', '/home/sunrise/.trae-server/manager-logs/1779923801733_489874'), ('SCRIPT_ID', '0c76007dbf92addb540f7ea8'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('BROWSER', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('OLDPWD', '/home/sunrise/CAR_WS'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('SERVER_APP_NAME', 'Trae'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5d24915-0c91-48fc-87b0-8b71453b1acb.sock'), ('OS_RELEASE_ID', 'ubuntu'), ('TRAE_RESOLVE_TYPE', 'ssh'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass-main.js'), ('SERVER_DOWNLOAD_PREFIX', 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/78f9592999aa7de189380ea552dd24807440dbb6/linux-debian10/'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/node'), ('NO_USE_FETCH', ''), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('SERVER_DIR', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TRAE_JWT_TOKEN_PATH', '/home/sunrise/.trae/trae-jwt-token'), ('LOGNAME', 'sunrise'), ('_', '/usr/bin/colcon'), ('TRAE_REMOTE_SKIP_REMOTE_CHECK', ''), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('DISTRO_VERSION', '1.107.1'), ('XDG_SESSION_ID', '4'), ('SERVER_INITIAL_EXTENSIONS', ''), ('EXTRACT_RETRY_COUNT', '0'), ('TRAE_DETECT_COUNTRY_CODE', ''), ('AHA_RUNTIME_DIR', '/home/sunrise/.trae-server/socks/20838/78f9592'), ('vscode_base_dir', '/home/sunrise/.trae-server'), ('PATH', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/remote-cli:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('PLATFORM', 'linux'), ('DISTRO_QUALITY', 'stable'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SERVER_SCRIPT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/index_trae.js'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-fe7feb85714abd87.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.trae-server/data/User/workspaceStorage/1355394486dbb9b1bc5e28e3c9dce9e7/ms-python.python/pythonrc.py'), ('SERVER_PIDFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.pid'), ('SERVER_LOGS_DIR', '/home/sunrise/.trae-server/logs'), ('TRAE_BRAND_NAME', 'Trae'), ('DOWNLOAD_RETRY_COUNT', '0'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f6a8551fc.sock'), ('TERM_PROGRAM', 'vscode'), ('SHELL', '/bin/bash'), ('SERVER_HOST', '127.0.0.1'), ('SERVER_LOGFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.log'), ('TRAE_STORE_REGION', 'SG'), ('DISTRO_VSCODIUM_RELEASE', ''), ('TMP_DIR', '/run/user/1000'), ('SERVER_TOKENFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.token'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('TRAE_REMOTE_EXTENSION_REGION', 'cn'), ('SERVER_EXTENSIONS_DIR', '/home/sunrise/.trae-server/extensions'), ('PWD', '/home/sunrise/CAR_WS/build/rf2o_laser_odometry'), ('SERVER_APP_VERSION', ''), ('TERM_PRODUCT', 'Trae'), ('SSH_CONNECTION', '192.168.3.116 51669 192.168.3.183 22'), ('SERVER_ARCH', 'arm64'), ('TRAE_DETECT_REGION', 'CN'), ('COLCON', '1'), ('SERVER_APP_QUALITY', 'stable'), ('SERVER_DATA_DIR', '/home/sunrise/.trae-server'), ('REMOTE_VERSION', '1155311451650_1')]), 'shell': False}
+[1.524111] (-) TimerEvent: {}
+[1.625587] (-) TimerEvent: {}
+[1.729416] (-) TimerEvent: {}
+[1.830620] (-) TimerEvent: {}
+[1.931846] (-) TimerEvent: {}
+[2.032990] (-) TimerEvent: {}
+[2.134312] (-) TimerEvent: {}
+[2.236580] (-) TimerEvent: {}
+[2.337665] (-) TimerEvent: {}
+[2.438762] (-) TimerEvent: {}
+[2.539903] (-) TimerEvent: {}
+[2.641137] (-) TimerEvent: {}
+[2.742288] (-) TimerEvent: {}
+[2.843494] (-) TimerEvent: {}
+[2.921074] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[2.924086] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble', '-DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/ydlidar_ros2_driver'], 'cwd': '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('SERVER_SCRIPT_PRODUCT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/product.json'), ('ARCH', 'aarch64'), ('SERVER_PACKAGE_NAME', 'Trae-linux-arm64-1155311451650_1.tar.gz'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.3.116 51669 22'), ('DISTRO_COMMIT', '78f9592999aa7de189380ea552dd24807440dbb6'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass.sh'), ('SERVER_LISTEN_FLAG', '--port=0'), ('MANAGER_LOGS_DIR', '/home/sunrise/.trae-server/manager-logs/1779923801733_489874'), ('SCRIPT_ID', '0c76007dbf92addb540f7ea8'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('BROWSER', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('OLDPWD', '/home/sunrise/CAR_WS'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('SERVER_APP_NAME', 'Trae'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5d24915-0c91-48fc-87b0-8b71453b1acb.sock'), ('OS_RELEASE_ID', 'ubuntu'), ('TRAE_RESOLVE_TYPE', 'ssh'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass-main.js'), ('SERVER_DOWNLOAD_PREFIX', 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/78f9592999aa7de189380ea552dd24807440dbb6/linux-debian10/'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/node'), ('NO_USE_FETCH', ''), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('SERVER_DIR', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TRAE_JWT_TOKEN_PATH', '/home/sunrise/.trae/trae-jwt-token'), ('LOGNAME', 'sunrise'), ('_', '/usr/bin/colcon'), ('TRAE_REMOTE_SKIP_REMOTE_CHECK', ''), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('DISTRO_VERSION', '1.107.1'), ('XDG_SESSION_ID', '4'), ('SERVER_INITIAL_EXTENSIONS', ''), ('EXTRACT_RETRY_COUNT', '0'), ('TRAE_DETECT_COUNTRY_CODE', ''), ('AHA_RUNTIME_DIR', '/home/sunrise/.trae-server/socks/20838/78f9592'), ('vscode_base_dir', '/home/sunrise/.trae-server'), ('PATH', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/remote-cli:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('PLATFORM', 'linux'), ('DISTRO_QUALITY', 'stable'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SERVER_SCRIPT', '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/index_trae.js'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-fe7feb85714abd87.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.trae-server/data/User/workspaceStorage/1355394486dbb9b1bc5e28e3c9dce9e7/ms-python.python/pythonrc.py'), ('SERVER_PIDFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.pid'), ('SERVER_LOGS_DIR', '/home/sunrise/.trae-server/logs'), ('TRAE_BRAND_NAME', 'Trae'), ('DOWNLOAD_RETRY_COUNT', '0'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f6a8551fc.sock'), ('TERM_PROGRAM', 'vscode'), ('SHELL', '/bin/bash'), ('SERVER_HOST', '127.0.0.1'), ('SERVER_LOGFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.log'), ('TRAE_STORE_REGION', 'SG'), ('DISTRO_VSCODIUM_RELEASE', ''), ('TMP_DIR', '/run/user/1000'), ('SERVER_TOKENFILE', '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.token'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('TRAE_REMOTE_EXTENSION_REGION', 'cn'), ('SERVER_EXTENSIONS_DIR', '/home/sunrise/.trae-server/extensions'), ('PWD', '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver'), ('SERVER_APP_VERSION', ''), ('TERM_PRODUCT', 'Trae'), ('SSH_CONNECTION', '192.168.3.116 51669 192.168.3.183 22'), ('SERVER_ARCH', 'arm64'), ('TRAE_DETECT_REGION', 'CN'), ('COLCON', '1'), ('SERVER_APP_QUALITY', 'stable'), ('SERVER_DATA_DIR', '/home/sunrise/.trae-server'), ('REMOTE_VERSION', '1155311451650_1')]), 'shell': False}
+[2.940163] (astra_camera_msgs) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:9 (find_package):\n'}
+[2.943479] (astra_camera_msgs) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[2.948236] (-) TimerEvent: {}
+[2.950646] (astra_camera_msgs) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[2.952425] (astra_camera_msgs) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[2.956093] (astra_camera_msgs) StderrLine: {'line': b'\n'}
+[2.958086] (astra_camera_msgs) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[2.960398] (astra_camera_msgs) StderrLine: {'line': b'  any of the following names:\n'}
+[2.962501] (astra_camera_msgs) StderrLine: {'line': b'\n'}
+[2.964924] (astra_camera_msgs) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[2.966011] (astra_camera_msgs) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[2.969546] (astra_camera_msgs) StderrLine: {'line': b'\n'}
+[2.975749] (astra_camera_msgs) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[2.979317] (astra_camera_msgs) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[2.984043] (astra_camera_msgs) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[2.984934] (astra_camera_msgs) StderrLine: {'line': b'  has been installed.\n'}
+[2.989378] (astra_camera_msgs) StderrLine: {'line': b'\n'}
+[2.990893] (astra_camera_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[2.994859] (astra_camera_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[2.997810] (astra_camera_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[2.999218] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.003025] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.010516] (astra_camera_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.018288] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.019910] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.023902] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.028377] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.034624] (astra_camera_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.042495] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.046858] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.050531] (-) TimerEvent: {}
+[3.052965] (astra_camera_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.057443] (astra_camera_msgs) StdoutLine: {'line': b'See also "/home/sunrise/CAR_WS/build/astra_camera_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[3.061571] (openslam_gmapping) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[3.065011] (openslam_gmapping) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[3.068177] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.069092] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.069801] (openslam_gmapping) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.070475] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.071143] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.071857] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.074967] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.077296] (openslam_gmapping) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.078364] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.081416] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.082703] (openslam_gmapping) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.083620] (openslam_gmapping) StdoutLine: {'line': b'See also "/home/sunrise/CAR_WS/build/openslam_gmapping/CMakeFiles/CMakeOutput.log".\n'}
+[3.085109] (openslam_gmapping) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:19 (find_package):\n'}
+[3.086200] (openslam_gmapping) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[3.087365] (openslam_gmapping) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[3.088441] (openslam_gmapping) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[3.089229] (openslam_gmapping) StderrLine: {'line': b'\n'}
+[3.090388] (openslam_gmapping) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[3.094978] (openslam_gmapping) StderrLine: {'line': b'  any of the following names:\n'}
+[3.098271] (openslam_gmapping) StderrLine: {'line': b'\n'}
+[3.101751] (openslam_gmapping) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[3.111526] (openslam_gmapping) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[3.117926] (openslam_gmapping) StderrLine: {'line': b'\n'}
+[3.121710] (openslam_gmapping) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[3.122710] (openslam_gmapping) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[3.125142] (openslam_gmapping) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[3.126310] (openslam_gmapping) StderrLine: {'line': b'  has been installed.\n'}
+[3.129570] (openslam_gmapping) StderrLine: {'line': b'\n'}
+[3.131693] (openslam_gmapping) StderrLine: {'line': b'\x1b[0m\n'}
+[3.136279] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[3.138382] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[3.139280] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.144340] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.146525] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.151019] (-) TimerEvent: {}
+[3.154370] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.155547] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.160786] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.161618] (openslam_gmapping) CommandEnded: {'returncode': 1}
+[3.164556] (astra_camera_msgs) CommandEnded: {'returncode': 1}
+[3.167769] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.168710] (openslam_gmapping) JobEnded: {'identifier': 'openslam_gmapping', 'rc': 1}
+[3.170801] (astra_camera_msgs) JobEnded: {'identifier': 'astra_camera_msgs', 'rc': 'SIGINT'}
+[3.172739] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.173727] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.174605] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.206272] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:13 (find_package):\n'}
+[3.208047] (rf2o_laser_odometry) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[3.208745] (rf2o_laser_odometry) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[3.209383] (rf2o_laser_odometry) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[3.210217] (rf2o_laser_odometry) StderrLine: {'line': b'\n'}
+[3.210883] (rf2o_laser_odometry) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[3.211537] (rf2o_laser_odometry) StderrLine: {'line': b'  any of the following names:\n'}
+[3.212146] (rf2o_laser_odometry) StderrLine: {'line': b'\n'}
+[3.213491] (rf2o_laser_odometry) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[3.214170] (rf2o_laser_odometry) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[3.214818] (rf2o_laser_odometry) StderrLine: {'line': b'\n'}
+[3.222590] (rf2o_laser_odometry) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[3.223601] (rf2o_laser_odometry) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[3.224384] (rf2o_laser_odometry) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[3.225050] (rf2o_laser_odometry) StderrLine: {'line': b'  has been installed.\n'}
+[3.225836] (rf2o_laser_odometry) StderrLine: {'line': b'\n'}
+[3.226529] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[0m\n'}
+[3.227203] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.227901] (rf2o_laser_odometry) StdoutLine: {'line': b'See also "/home/sunrise/CAR_WS/build/rf2o_laser_odometry/CMakeFiles/CMakeOutput.log".\n'}
+[3.235107] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 'SIGINT'}
+[3.251269] (-) TimerEvent: {}
+[3.265157] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[3.351476] (-) TimerEvent: {}
+[3.452467] (-) TimerEvent: {}
+[3.553482] (-) TimerEvent: {}
+[3.588426] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[3.621225] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.653702] (-) TimerEvent: {}
+[3.754729] (-) TimerEvent: {}
+[3.855862] (-) TimerEvent: {}
+[3.956872] (-) TimerEvent: {}
+[4.000403] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.048811] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.049976] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.052065] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.057046] (-) TimerEvent: {}
+[4.067915] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.157244] (-) TimerEvent: {}
+[4.258260] (-) TimerEvent: {}
+[4.359270] (-) TimerEvent: {}
+[4.460337] (-) TimerEvent: {}
+[4.498116] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.548231] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.549642] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.552292] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.560552] (-) TimerEvent: {}
+[4.596253] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:15 (find_package):\n'}
+[4.597246] (ydlidar_ros2_driver) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[4.597973] (ydlidar_ros2_driver) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[4.598655] (ydlidar_ros2_driver) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[4.599333] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[4.600039] (ydlidar_ros2_driver) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[4.600687] (ydlidar_ros2_driver) StderrLine: {'line': b'  any of the following names:\n'}
+[4.601332] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[4.601962] (ydlidar_ros2_driver) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[4.602876] (ydlidar_ros2_driver) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[4.603556] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[4.604190] (ydlidar_ros2_driver) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[4.604809] (ydlidar_ros2_driver) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[4.605498] (ydlidar_ros2_driver) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[4.606117] (ydlidar_ros2_driver) StderrLine: {'line': b'  has been installed.\n'}
+[4.606707] (ydlidar_ros2_driver) StderrLine: {'line': b'\n'}
+[4.607312] (ydlidar_ros2_driver) StderrLine: {'line': b'\x1b[0m\n'}
+[4.607895] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[4.608518] (ydlidar_ros2_driver) StdoutLine: {'line': b'See also "/home/sunrise/CAR_WS/build/ydlidar_ros2_driver/CMakeFiles/CMakeOutput.log".\n'}
+[4.622584] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 'SIGINT'}
+[4.660800] (-) TimerEvent: {}
+[4.761777] (-) TimerEvent: {}
+[4.862821] (-) TimerEvent: {}
+[4.964010] (-) TimerEvent: {}
+[5.065119] (-) TimerEvent: {}
+[5.166409] (-) TimerEvent: {}
+[5.267846] (-) TimerEvent: {}
+[5.368922] (-) TimerEvent: {}
+[5.469959] (-) TimerEvent: {}
+[5.570997] (-) TimerEvent: {}
+[5.672013] (-) TimerEvent: {}
+[5.773002] (-) TimerEvent: {}
+[5.874274] (-) TimerEvent: {}
+[5.975609] (-) TimerEvent: {}
+[6.076669] (-) TimerEvent: {}
+[6.177868] (-) TimerEvent: {}
+[6.279922] (-) TimerEvent: {}
+[6.385473] (-) TimerEvent: {}
+[6.486824] (-) TimerEvent: {}
+[6.516749] (r3plus_bringup) JobEnded: {'identifier': 'r3plus_bringup', 'rc': 'SIGINT'}
+[6.587061] (-) TimerEvent: {}
+[6.615953] (yahboomcar_ctrl) JobEnded: {'identifier': 'yahboomcar_ctrl', 'rc': 'SIGINT'}
+[6.630570] (astra_camera) JobSkipped: {'identifier': 'astra_camera'}
+[6.630895] (slam_gmapping) JobSkipped: {'identifier': 'slam_gmapping'}
+[6.631106] (-) EventReactorShutdown: {}

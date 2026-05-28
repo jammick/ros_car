@@ -1,0 +1,570 @@
+[1.099s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.100s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb5c59570>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb5c58730>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb5c58730>>)
+[1.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.406s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.406s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.406s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.406s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.407s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.407s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sunrise/CAR_WS'
+[1.407s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.518s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.518s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.519s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.519s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.519s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.520s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.520s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.521s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.521s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.522s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.522s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.523s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.523s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.523s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.524s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.524s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.524s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.525s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.525s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.525s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.525s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.526s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.526s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.526s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.527s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.527s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.527s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extensions ['ignore', 'ignore_ament_install']
+[1.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extension 'ignore'
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extension 'ignore_ament_install'
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extensions ['colcon_pkg']
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extension 'colcon_pkg'
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extensions ['colcon_meta']
+[1.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extension 'colcon_meta'
+[1.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extensions ['ros']
+[1.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera) by extension 'ros'
+[1.559s] DEBUG:colcon.colcon_core.package_identification:Package 'src/astra_camera' with type 'ros.ament_cmake' and name 'astra_camera'
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extension 'ignore'
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extension 'ignore_ament_install'
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extensions ['colcon_pkg']
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extension 'colcon_pkg'
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extensions ['colcon_meta']
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extension 'colcon_meta'
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extensions ['ros']
+[1.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/astra_camera_msgs) by extension 'ros'
+[1.567s] DEBUG:colcon.colcon_core.package_identification:Package 'src/astra_camera_msgs' with type 'ros.ament_cmake' and name 'astra_camera_msgs'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extensions ['ignore', 'ignore_ament_install']
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extension 'ignore'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extension 'ignore_ament_install'
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extensions ['colcon_pkg']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extension 'colcon_pkg'
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extensions ['colcon_meta']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extension 'colcon_meta'
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extensions ['ros']
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(src/openslam_gmapping) by extension 'ros'
+[1.574s] DEBUG:colcon.colcon_core.package_identification:Package 'src/openslam_gmapping' with type 'ros.ament_cmake' and name 'openslam_gmapping'
+[1.575s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.575s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extension 'ignore'
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extension 'ignore_ament_install'
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extensions ['colcon_pkg']
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extension 'colcon_pkg'
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extensions ['colcon_meta']
+[1.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extension 'colcon_meta'
+[1.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extensions ['ros']
+[1.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/r3plus_bringup) by extension 'ros'
+[1.583s] DEBUG:colcon.colcon_core.package_identification:Package 'src/r3plus_bringup' with type 'ros.ament_python' and name 'r3plus_bringup'
+[1.584s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ignore', 'ignore_ament_install']
+[1.585s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore'
+[1.585s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore_ament_install'
+[1.585s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_pkg']
+[1.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_pkg'
+[1.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_meta']
+[1.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_meta'
+[1.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ros']
+[1.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ros'
+[1.594s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rf2o_laser_odometry' with type 'ros.ament_cmake' and name 'rf2o_laser_odometry'
+[1.595s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extensions ['ignore', 'ignore_ament_install']
+[1.595s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extension 'ignore'
+[1.595s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extension 'ignore_ament_install'
+[1.596s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extensions ['colcon_pkg']
+[1.596s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extension 'colcon_pkg'
+[1.596s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extensions ['colcon_meta']
+[1.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extension 'colcon_meta'
+[1.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extensions ['ros']
+[1.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_gmapping) by extension 'ros'
+[1.607s] DEBUG:colcon.colcon_core.package_identification:Package 'src/slam_gmapping' with type 'ros.ament_cmake' and name 'slam_gmapping'
+[1.607s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extensions ['ignore', 'ignore_ament_install']
+[1.608s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extension 'ignore'
+[1.608s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extension 'ignore_ament_install'
+[1.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extensions ['colcon_pkg']
+[1.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extension 'colcon_pkg'
+[1.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extensions ['colcon_meta']
+[1.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extension 'colcon_meta'
+[1.610s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extensions ['ros']
+[1.610s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_ctrl) by extension 'ros'
+[1.614s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_ctrl' with type 'ros.ament_python' and name 'yahboomcar_ctrl'
+[1.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['ignore', 'ignore_ament_install']
+[1.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'ignore'
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'ignore_ament_install'
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['colcon_pkg']
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'colcon_pkg'
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['colcon_meta']
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'colcon_meta'
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['ros']
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'ros'
+[1.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['cmake', 'python']
+[1.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'cmake'
+[1.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'python'
+[1.619s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extensions ['python_setup_py']
+[1.619s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description) by extension 'python_setup_py'
+[1.619s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['ignore', 'ignore_ament_install']
+[1.620s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'ignore'
+[1.620s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'ignore_ament_install'
+[1.621s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['colcon_pkg']
+[1.621s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'colcon_pkg'
+[1.621s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['colcon_meta']
+[1.621s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'colcon_meta'
+[1.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['ros']
+[1.622s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'ros'
+[1.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['cmake', 'python']
+[1.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'cmake'
+[1.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'python'
+[1.623s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extensions ['python_setup_py']
+[1.624s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_description/urdf) by extension 'python_setup_py'
+[1.624s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extensions ['ignore', 'ignore_ament_install']
+[1.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extension 'ignore'
+[1.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extension 'ignore_ament_install'
+[1.625s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extensions ['colcon_pkg']
+[1.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extension 'colcon_pkg'
+[1.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extensions ['colcon_meta']
+[1.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extension 'colcon_meta'
+[1.626s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extensions ['ros']
+[1.627s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver-humble) by extension 'ros'
+[1.631s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver-humble' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[1.632s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.632s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.632s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.632s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.633s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.790s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.808s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/humble
+[1.819s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.073s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_args' from command line to 'None'
+[2.073s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_target' from command line to 'None'
+[2.074s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.074s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[2.074s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[2.074s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[2.074s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[2.075s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[2.075s] Level 5:colcon.colcon_core.verb:set package 'astra_camera_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.075s] DEBUG:colcon.colcon_core.verb:Building package 'astra_camera_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/astra_camera_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/astra_camera_msgs', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/astra_camera_msgs', 'symlink_install': False, 'test_result_base': None}
+[2.078s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_args' from command line to 'None'
+[2.078s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_target' from command line to 'None'
+[2.078s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.078s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_clean_cache' from command line to 'False'
+[2.079s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_clean_first' from command line to 'False'
+[2.079s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'cmake_force_configure' from command line to 'False'
+[2.079s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'ament_cmake_args' from command line to 'None'
+[2.079s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'catkin_cmake_args' from command line to 'None'
+[2.079s] Level 5:colcon.colcon_core.verb:set package 'openslam_gmapping' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.079s] DEBUG:colcon.colcon_core.verb:Building package 'openslam_gmapping' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/openslam_gmapping', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/openslam_gmapping', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/openslam_gmapping', 'symlink_install': False, 'test_result_base': None}
+[2.082s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_args' from command line to 'None'
+[2.082s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_target' from command line to 'None'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.084s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.084s] Level 5:colcon.colcon_core.verb:set package 'r3plus_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.084s] DEBUG:colcon.colcon_core.verb:Building package 'r3plus_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/r3plus_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/r3plus_bringup', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/r3plus_bringup', 'symlink_install': False, 'test_result_base': None}
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_args' from command line to 'None'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target' from command line to 'None'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_cache' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_first' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_force_configure' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'ament_cmake_args' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_cmake_args' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.089s] DEBUG:colcon.colcon_core.verb:Building package 'rf2o_laser_odometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/rf2o_laser_odometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/rf2o_laser_odometry', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/rf2o_laser_odometry', 'symlink_install': False, 'test_result_base': None}
+[2.092s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_args' from command line to 'None'
+[2.092s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_target' from command line to 'None'
+[2.092s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.092s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_clean_cache' from command line to 'False'
+[2.092s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_clean_first' from command line to 'False'
+[2.093s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'cmake_force_configure' from command line to 'False'
+[2.093s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'ament_cmake_args' from command line to 'None'
+[2.093s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'catkin_cmake_args' from command line to 'None'
+[2.093s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_ctrl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.093s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_ctrl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/yahboomcar_ctrl', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/yahboomcar_ctrl', 'symlink_install': False, 'test_result_base': None}
+[2.096s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_args' from command line to 'None'
+[2.096s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target' from command line to 'None'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_first' from command line to 'False'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_force_configure' from command line to 'False'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'ament_cmake_args' from command line to 'None'
+[2.097s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[2.098s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.098s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar_ros2_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble', 'symlink_install': False, 'test_result_base': None}
+[2.101s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_args' from command line to 'None'
+[2.101s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_target' from command line to 'None'
+[2.101s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.101s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[2.101s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_clean_first' from command line to 'False'
+[2.102s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'cmake_force_configure' from command line to 'False'
+[2.102s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'ament_cmake_args' from command line to 'None'
+[2.102s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[2.102s] Level 5:colcon.colcon_core.verb:set package 'astra_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.102s] DEBUG:colcon.colcon_core.verb:Building package 'astra_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/astra_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/astra_camera', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/astra_camera', 'symlink_install': False, 'test_result_base': None}
+[2.105s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_args' from command line to 'None'
+[2.105s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_target' from command line to 'None'
+[2.106s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.106s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_clean_cache' from command line to 'False'
+[2.106s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_clean_first' from command line to 'False'
+[2.106s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'cmake_force_configure' from command line to 'False'
+[2.106s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'ament_cmake_args' from command line to 'None'
+[2.107s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'catkin_cmake_args' from command line to 'None'
+[2.107s] Level 5:colcon.colcon_core.verb:set package 'slam_gmapping' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.107s] DEBUG:colcon.colcon_core.verb:Building package 'slam_gmapping' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/CAR_WS/build/slam_gmapping', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/CAR_WS/install/slam_gmapping', 'merge_install': False, 'path': '/home/sunrise/CAR_WS/src/slam_gmapping', 'symlink_install': False, 'test_result_base': None}
+[2.108s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.114s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.115s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/astra_camera_msgs' with build type 'ament_cmake'
+[2.116s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/astra_camera_msgs'
+[2.136s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.137s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.137s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.154s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/openslam_gmapping' with build type 'ament_cmake'
+[2.155s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/openslam_gmapping'
+[2.157s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.158s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.173s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sunrise/CAR_WS/src/r3plus_bringup' with build type 'ament_python'
+[2.174s] Level 1:colcon.colcon_core.shell:create_environment_hook('r3plus_bringup', 'ament_prefix_path')
+[2.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/ament_prefix_path.ps1'
+[2.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/ament_prefix_path.dsv'
+[2.185s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/ament_prefix_path.sh'
+[2.191s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.192s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.206s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/rf2o_laser_odometry' with build type 'ament_cmake'
+[2.206s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/rf2o_laser_odometry'
+[2.208s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.209s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.225s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl' with build type 'ament_python'
+[2.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_ctrl', 'ament_prefix_path')
+[2.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/ament_prefix_path.ps1'
+[2.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/ament_prefix_path.dsv'
+[2.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/ament_prefix_path.sh'
+[2.237s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.238s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.253s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble' with build type 'ament_cmake'
+[2.254s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble'
+[2.256s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.257s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.298s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera_msgs -- -j8 -l8
+[2.321s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/openslam_gmapping -- -j8 -l8
+[3.860s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'r3plus_bringup' doesn't explicitly install the 'package.xml' file (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[3.861s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sunrise/CAR_WS/src/r3plus_bringup'
+[3.863s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.863s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/rf2o_laser_odometry -- -j8 -l8
+[5.354s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'yahboomcar_ctrl' doesn't explicitly install the 'package.xml' file (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[5.356s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl'
+[5.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/ydlidar_ros2_driver -- -j8 -l8
+[5.438s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/openslam_gmapping -- -j8 -l8
+[5.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/openslam_gmapping
+[5.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera_msgs -- -j8 -l8
+[5.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera_msgs
+[5.493s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/rf2o_laser_odometry -- -j8 -l8
+[5.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/rf2o_laser_odometry
+[5.611s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openslam_gmapping)
+[5.700s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping' for CMake module files
+[5.706s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping' for CMake config files
+[5.708s] Level 1:colcon.colcon_core.shell:create_environment_hook('openslam_gmapping', 'cmake_prefix_path')
+[5.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.ps1'
+[5.723s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.dsv'
+[5.751s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.sh'
+[5.756s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib'
+[5.758s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/bin'
+[5.758s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib/pkgconfig/openslam_gmapping.pc'
+[5.761s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib/python3.10/site-packages'
+[5.763s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/bin'
+[5.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.ps1'
+[5.778s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.dsv'
+[5.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.sh'
+[5.801s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.bash'
+[5.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.zsh'
+[5.814s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/openslam_gmapping/share/colcon-core/packages/openslam_gmapping)
+[5.826s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openslam_gmapping)
+[5.827s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping' for CMake module files
+[5.845s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping' for CMake config files
+[5.866s] Level 1:colcon.colcon_core.shell:create_environment_hook('openslam_gmapping', 'cmake_prefix_path')
+[5.868s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.ps1'
+[5.874s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.dsv'
+[5.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/hook/cmake_prefix_path.sh'
+[5.885s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib'
+[5.887s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/bin'
+[5.888s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib/pkgconfig/openslam_gmapping.pc'
+[5.891s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/lib/python3.10/site-packages'
+[5.894s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/openslam_gmapping/bin'
+[5.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.ps1'
+[5.905s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.dsv'
+[5.913s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.sh'
+[5.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.bash'
+[5.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/openslam_gmapping/share/openslam_gmapping/package.zsh'
+[5.929s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/openslam_gmapping/share/colcon-core/packages/openslam_gmapping)
+[5.934s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/slam_gmapping' with build type 'ament_cmake'
+[5.935s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/slam_gmapping'
+[5.936s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.937s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.966s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[5.968s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry' for CMake module files
+[5.974s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry' for CMake config files
+[5.979s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[5.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[5.986s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[5.990s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[5.998s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib'
+[6.000s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/bin'
+[6.001s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[6.003s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[6.006s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/bin'
+[6.008s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[6.014s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[6.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[6.025s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[6.031s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/openslam_gmapping
+[6.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[6.036s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[6.045s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[6.046s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry' for CMake module files
+[6.050s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry' for CMake config files
+[6.060s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[6.062s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[6.067s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[6.071s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[6.078s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib'
+[6.080s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/bin'
+[6.080s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[6.082s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[6.085s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/bin'
+[6.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[6.094s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[6.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[6.104s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[6.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[6.115s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[6.126s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(astra_camera_msgs)
+[6.128s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs' for CMake module files
+[6.142s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs' for CMake config files
+[6.153s] Level 1:colcon.colcon_core.shell:create_environment_hook('astra_camera_msgs', 'cmake_prefix_path')
+[6.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.ps1'
+[6.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/rf2o_laser_odometry
+[6.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.dsv'
+[6.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.sh'
+[6.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera_msgs
+[6.175s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib'
+[6.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('astra_camera_msgs', 'ld_library_path_lib')
+[6.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.ps1'
+[6.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.dsv'
+[6.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.sh'
+[6.187s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/bin'
+[6.187s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/pkgconfig/astra_camera_msgs.pc'
+[6.189s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/python3.10/site-packages'
+[6.192s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/bin'
+[6.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.ps1'
+[6.199s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.dsv'
+[6.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.sh'
+[6.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.bash'
+[6.209s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.zsh'
+[6.212s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/astra_camera_msgs/share/colcon-core/packages/astra_camera_msgs)
+[6.217s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(astra_camera_msgs)
+[6.219s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs' for CMake module files
+[6.223s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs' for CMake config files
+[6.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('astra_camera_msgs', 'cmake_prefix_path')
+[6.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.ps1'
+[6.230s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.dsv'
+[6.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/cmake_prefix_path.sh'
+[6.237s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib'
+[6.238s] Level 1:colcon.colcon_core.shell:create_environment_hook('astra_camera_msgs', 'ld_library_path_lib')
+[6.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.ps1'
+[6.243s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.dsv'
+[6.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/hook/ld_library_path_lib.sh'
+[6.248s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/bin'
+[6.249s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/pkgconfig/astra_camera_msgs.pc'
+[6.250s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/python3.10/site-packages'
+[6.253s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera_msgs/bin'
+[6.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.ps1'
+[6.260s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.dsv'
+[6.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.sh'
+[6.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.bash'
+[6.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.zsh'
+[6.275s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/astra_camera_msgs/share/colcon-core/packages/astra_camera_msgs)
+[6.283s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/ydlidar_ros2_driver -- -j8 -l8
+[6.292s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/ydlidar_ros2_driver
+[6.295s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sunrise/CAR_WS/src/astra_camera' with build type 'ament_cmake'
+[6.295s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sunrise/CAR_WS/src/astra_camera'
+[6.297s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.298s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/slam_gmapping': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping/lib:${LD_LIBRARY_PATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/slam_gmapping -- -j8 -l8
+[6.452s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[6.455s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver' for CMake module files
+[6.467s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver' for CMake config files
+[6.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[6.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[6.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/astra_camera': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera -- -j8 -l8
+[6.485s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/ydlidar_ros2_driver
+[6.487s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[6.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[6.493s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib'
+[6.494s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/bin'
+[6.495s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[6.496s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[6.499s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/bin'
+[6.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[6.506s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[6.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[6.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[6.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[6.519s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[6.523s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[6.525s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver' for CMake module files
+[6.530s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver' for CMake config files
+[6.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[6.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[6.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[6.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[6.543s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib'
+[6.544s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/bin'
+[6.544s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[6.546s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[6.549s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/bin'
+[6.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[6.557s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[6.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[6.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[6.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[6.570s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[6.713s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/slam_gmapping' returned '0': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping/lib:${LD_LIBRARY_PATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/slam_gmapping -- -j8 -l8
+[6.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/build/slam_gmapping': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping/lib:${LD_LIBRARY_PATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/slam_gmapping
+[6.773s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_gmapping)
+[6.775s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping' for CMake module files
+[6.787s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/slam_gmapping' returned '0': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/openslam_gmapping/lib:${LD_LIBRARY_PATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/slam_gmapping
+[6.796s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping' for CMake config files
+[6.798s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_gmapping', 'cmake_prefix_path')
+[6.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.ps1'
+[6.803s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.dsv'
+[6.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.sh'
+[6.810s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib'
+[6.810s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/bin'
+[6.811s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib/pkgconfig/slam_gmapping.pc'
+[6.812s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib/python3.10/site-packages'
+[6.815s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/bin'
+[6.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.ps1'
+[6.822s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.dsv'
+[6.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.sh'
+[6.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.bash'
+[6.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.zsh'
+[6.840s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/slam_gmapping/share/colcon-core/packages/slam_gmapping)
+[6.845s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_gmapping)
+[6.847s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping' for CMake module files
+[6.854s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping' for CMake config files
+[6.856s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_gmapping', 'cmake_prefix_path')
+[6.858s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.ps1'
+[6.862s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.dsv'
+[6.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/hook/cmake_prefix_path.sh'
+[6.870s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib'
+[6.874s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/bin'
+[6.877s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib/pkgconfig/slam_gmapping.pc'
+[6.881s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/lib/python3.10/site-packages'
+[6.884s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/slam_gmapping/bin'
+[6.887s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.ps1'
+[6.892s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.dsv'
+[6.897s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.sh'
+[6.918s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.bash'
+[6.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/slam_gmapping/share/slam_gmapping/package.zsh'
+[6.930s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/slam_gmapping/share/colcon-core/packages/slam_gmapping)
+[11.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --single-version-externally-managed install_data
+[11.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sunrise/CAR_WS/src/r3plus_bringup': PYTHONPATH=/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/r3plus_bringup build --build-base /home/sunrise/CAR_WS/build/r3plus_bringup/build install --record /home/sunrise/CAR_WS/build/r3plus_bringup/install.log --single-version-externally-managed install_data
+[18.907s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl' for CMake module files
+[18.910s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl' for CMake config files
+[18.919s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib'
+[18.919s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/bin'
+[18.914s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl' returned '0': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --single-version-externally-managed install_data
+[18.921s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/pkgconfig/yahboomcar_ctrl.pc'
+[18.925s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages'
+[18.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_ctrl', 'pythonpath')
+[18.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/pythonpath.ps1'
+[18.942s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/pythonpath.dsv'
+[18.961s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/hook/pythonpath.sh'
+[18.968s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/bin'
+[18.969s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_ctrl)
+[18.972s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/package.ps1'
+[18.978s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/package.dsv'
+[18.984s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/package.sh'
+[18.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/package.bash'
+[18.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/package.zsh'
+[18.999s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/colcon-core/packages/yahboomcar_ctrl)
+[20.197s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup' for CMake module files
+[20.204s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/src/r3plus_bringup' returned '0': PYTHONPATH=/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/r3plus_bringup build --build-base /home/sunrise/CAR_WS/build/r3plus_bringup/build install --record /home/sunrise/CAR_WS/build/r3plus_bringup/install.log --single-version-externally-managed install_data
+[20.207s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup' for CMake config files
+[20.211s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup/lib'
+[20.212s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup/bin'
+[20.213s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup/lib/pkgconfig/r3plus_bringup.pc'
+[20.215s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages'
+[20.216s] Level 1:colcon.colcon_core.shell:create_environment_hook('r3plus_bringup', 'pythonpath')
+[20.218s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/pythonpath.ps1'
+[20.243s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/pythonpath.dsv'
+[20.247s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/hook/pythonpath.sh'
+[20.259s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/r3plus_bringup/bin'
+[20.260s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(r3plus_bringup)
+[20.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/package.ps1'
+[20.290s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/package.dsv'
+[20.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/package.sh'
+[20.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/package.bash'
+[20.318s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/package.zsh'
+[20.322s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/r3plus_bringup/share/colcon-core/packages/r3plus_bringup)
+[231.952s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sunrise/CAR_WS/build/astra_camera' returned '2': AMENT_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib PYTHONPATH=/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera -- -j8 -l8
+[231.955s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(astra_camera)
+[231.959s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera' for CMake module files
+[231.961s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera' for CMake config files
+[231.962s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera/bin'
+[231.963s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera/lib/pkgconfig/astra_camera.pc'
+[231.964s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera/lib/python3.10/site-packages'
+[231.967s] Level 1:colcon.colcon_core.environment:checking '/home/sunrise/CAR_WS/install/astra_camera/bin'
+[231.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.ps1'
+[231.984s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.dsv'
+[231.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.sh'
+[231.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.bash'
+[232.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/sunrise/CAR_WS/install/astra_camera/share/astra_camera/package.zsh'
+[232.004s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sunrise/CAR_WS/install/astra_camera/share/colcon-core/packages/astra_camera)
+[232.017s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[232.018s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[232.018s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[232.019s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[232.023s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[232.025s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sunrise/CAR_WS/install/local_setup.ps1'
+[232.032s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sunrise/CAR_WS/install/_local_setup_util_ps1.py'
+[232.043s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sunrise/CAR_WS/install/setup.ps1'
+[232.050s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sunrise/CAR_WS/install/local_setup.sh'
+[232.056s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sunrise/CAR_WS/install/_local_setup_util_sh.py'
+[232.060s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sunrise/CAR_WS/install/setup.sh'
+[232.066s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sunrise/CAR_WS/install/local_setup.bash'
+[232.070s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sunrise/CAR_WS/install/setup.bash'
+[232.076s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sunrise/CAR_WS/install/local_setup.zsh'
+[232.080s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sunrise/CAR_WS/install/setup.zsh'

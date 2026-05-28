@@ -1,0 +1,100 @@
+[3.394s] Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake /home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/ydlidar_ros2_driver
+[3.471s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[6.793s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.668s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[8.148s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.198s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.242s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.328s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.543s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.934s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[8.960s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[9.771s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.039s] -- Found FastRTPS: /opt/ros/humble/include  
+[10.248s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.300s] -- Looking for pthread.h
+[10.798s] -- Looking for pthread.h - found
+[10.800s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.354s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.361s] -- Found Threads: TRUE  
+[11.801s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[12.065s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[12.319s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[12.586s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[13.542s] -- Added test 'copyright' to check source files copyright and LICENSE
+[13.552s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.557s] -- Configured cppcheck include dirs: /home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src
+[13.557s] -- Configured cppcheck exclude dirs and/or files: 
+[13.568s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[13.571s] -- Configured cpplint exclude dirs and/or files: 
+[13.572s] -- Added test 'flake8' to check Python code syntax and style conventions
+[13.576s] -- Added test 'lint_cmake' to check CMake code style
+[13.590s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[13.601s] -- Added test 'uncrustify' to check C / C++ code style
+[13.602s] -- Configured uncrustify additional arguments: 
+[13.620s] -- Added test 'xmllint' to check XML markup files
+[13.636s] -- Configuring done
+[13.729s] -- Generating done
+[13.767s] -- Build files have been written to: /home/sunrise/CAR_WS/build/ydlidar_ros2_driver
+[13.875s] Invoked command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake /home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/ydlidar_ros2_driver
+[13.882s] Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/ydlidar_ros2_driver -- -j8 -l8
+[14.392s] [ 25%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o[0m
+[14.415s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o[0m
+[45.099s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:[m[K In lambda function:
+[45.104s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:169:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.115s]   169 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[45.123s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[45.129s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:170:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.140s]   170 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[45.145s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[45.150s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:171:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.160s]   171 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[45.166s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[45.288s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:[m[K In lambda function:
+[45.299s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:179:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.304s]   179 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[45.309s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[45.314s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:180:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.319s]   180 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[45.324s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[45.344s] [01m[K/home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble/src/ydlidar_ros2_driver_node.cpp:181:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.349s]   181 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[45.354s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[76.231s] [ 75%] [32m[1mLinking CXX executable ydlidar_ros2_driver_node[0m
+[80.801s] [ 75%] Built target ydlidar_ros2_driver_node
+[96.893s] [100%] [32m[1mLinking CXX executable ydlidar_ros2_driver_client[0m
+[101.199s] [100%] Built target ydlidar_ros2_driver_client
+[101.264s] Invoked command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --build /home/sunrise/CAR_WS/build/ydlidar_ros2_driver -- -j8 -l8
+[101.278s] Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/ydlidar_ros2_driver
+[101.306s] -- Install configuration: ""
+[101.311s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[101.333s] -- Set runtime path of "/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node" to ""
+[101.335s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[101.377s] -- Set runtime path of "/home/sunrise/CAR_WS/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client" to ""
+[101.380s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch
+[101.383s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[101.386s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[101.389s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[101.396s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params
+[101.402s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X3_pro.yaml
+[101.402s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[101.409s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup
+[101.410s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[101.414s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config
+[101.415s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[101.422s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[101.430s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[101.436s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[101.442s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[101.448s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[101.453s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[101.459s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[101.464s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[101.470s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[101.475s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[101.481s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[101.486s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[101.496s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[101.505s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[101.509s] -- Installing: /home/sunrise/CAR_WS/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[101.526s] Invoked command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-4) \w [$?] $ /usr/bin/cmake --install /home/sunrise/CAR_WS/build/ydlidar_ros2_driver

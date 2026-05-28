@@ -1,0 +1,32 @@
+[1.461s] Invoking command in '/home/sunrise/CAR_WS/build/rf2o_laser_odometry': /usr/bin/cmake /home/sunrise/CAR_WS/src/rf2o_laser_odometry -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/rf2o_laser_odometry
+[3.076s] -- The C compiler identification is GNU 11.2.0
+[3.077s] -- The CXX compiler identification is GNU 11.2.0
+[3.082s] -- Detecting C compiler ABI info
+[3.084s] -- Detecting C compiler ABI info - done
+[3.089s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.093s] -- Detecting C compile features
+[3.099s] -- Detecting C compile features - done
+[3.100s] -- Detecting CXX compiler ABI info
+[3.107s] -- Detecting CXX compiler ABI info - done
+[3.112s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.113s] -- Detecting CXX compile features
+[3.113s] -- Detecting CXX compile features - done
+[3.146s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[3.147s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[3.147s]   has asked CMake to find a package configuration file provided by
+[3.148s]   "ament_cmake", but CMake did not find one.
+[3.149s] 
+[3.150s]   Could not find a package configuration file provided by "ament_cmake" with
+[3.150s]   any of the following names:
+[3.151s] 
+[3.152s]     ament_cmakeConfig.cmake
+[3.153s]     ament_cmake-config.cmake
+[3.160s] 
+[3.162s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[3.162s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[3.163s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[3.164s]   has been installed.
+[3.165s] 
+[3.165s] [0m
+[3.166s] -- Configuring incomplete, errors occurred!
+[3.167s] See also "/home/sunrise/CAR_WS/build/rf2o_laser_odometry/CMakeFiles/CMakeOutput.log".

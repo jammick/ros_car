@@ -1,0 +1,2 @@
+Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs
+Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '1': /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs

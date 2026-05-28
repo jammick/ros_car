@@ -1,0 +1,32 @@
+[2.847s] Invoking command in '/home/sunrise/CAR_WS/build/ydlidar_ros2_driver': /usr/bin/cmake /home/sunrise/CAR_WS/src/ydlidar_ros2_driver-humble -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/ydlidar_ros2_driver
+[3.177s] -- The C compiler identification is GNU 11.2.0
+[3.500s] -- The CXX compiler identification is GNU 11.2.0
+[3.533s] -- Detecting C compiler ABI info
+[3.912s] -- Detecting C compiler ABI info - done
+[3.961s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.962s] -- Detecting C compile features
+[3.964s] -- Detecting C compile features - done
+[3.980s] -- Detecting CXX compiler ABI info
+[4.410s] -- Detecting CXX compiler ABI info - done
+[4.460s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.462s] -- Detecting CXX compile features
+[4.464s] -- Detecting CXX compile features - done
+[4.508s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[4.509s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[4.510s]   has asked CMake to find a package configuration file provided by
+[4.510s]   "ament_cmake", but CMake did not find one.
+[4.511s] 
+[4.512s]   Could not find a package configuration file provided by "ament_cmake" with
+[4.512s]   any of the following names:
+[4.513s] 
+[4.514s]     ament_cmakeConfig.cmake
+[4.515s]     ament_cmake-config.cmake
+[4.515s] 
+[4.516s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[4.517s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[4.517s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[4.518s]   has been installed.
+[4.518s] 
+[4.519s] [0m
+[4.520s] -- Configuring incomplete, errors occurred!
+[4.520s] See also "/home/sunrise/CAR_WS/build/ydlidar_ros2_driver/CMakeFiles/CMakeOutput.log".
