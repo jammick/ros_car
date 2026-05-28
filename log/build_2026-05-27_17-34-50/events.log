@@ -1,0 +1,153 @@
+[0.000000] (-) TimerEvent: {}
+[0.000684] (r3plus_bringup) JobQueued: {'identifier': 'r3plus_bringup', 'dependencies': OrderedDict()}
+[0.001885] (yahboomcar_ctrl) JobQueued: {'identifier': 'yahboomcar_ctrl', 'dependencies': OrderedDict()}
+[0.002651] (r3plus_bringup) JobStarted: {'identifier': 'r3plus_bringup'}
+[0.047159] (yahboomcar_ctrl) JobStarted: {'identifier': 'yahboomcar_ctrl'}
+[0.098681] (-) TimerEvent: {}
+[0.199114] (-) TimerEvent: {}
+[0.299590] (-) TimerEvent: {}
+[0.400037] (-) TimerEvent: {}
+[0.500459] (-) TimerEvent: {}
+[0.600839] (-) TimerEvent: {}
+[0.701208] (-) TimerEvent: {}
+[0.801597] (-) TimerEvent: {}
+[0.901976] (-) TimerEvent: {}
+[1.002336] (-) TimerEvent: {}
+[1.102693] (-) TimerEvent: {}
+[1.203045] (-) TimerEvent: {}
+[1.303473] (-) TimerEvent: {}
+[1.403929] (-) TimerEvent: {}
+[1.504360] (-) TimerEvent: {}
+[1.604779] (-) TimerEvent: {}
+[1.705178] (-) TimerEvent: {}
+[1.805604] (-) TimerEvent: {}
+[1.906069] (-) TimerEvent: {}
+[2.006425] (-) TimerEvent: {}
+[2.106763] (-) TimerEvent: {}
+[2.207120] (-) TimerEvent: {}
+[2.307474] (-) TimerEvent: {}
+[2.407843] (-) TimerEvent: {}
+[2.508235] (-) TimerEvent: {}
+[2.608654] (-) TimerEvent: {}
+[2.709143] (-) TimerEvent: {}
+[2.809628] (-) TimerEvent: {}
+[2.910052] (-) TimerEvent: {}
+[3.010454] (-) TimerEvent: {}
+[3.110852] (-) TimerEvent: {}
+[3.211245] (-) TimerEvent: {}
+[3.311622] (-) TimerEvent: {}
+[3.412009] (-) TimerEvent: {}
+[3.512405] (-) TimerEvent: {}
+[3.612779] (-) TimerEvent: {}
+[3.713149] (-) TimerEvent: {}
+[3.813531] (-) TimerEvent: {}
+[3.913906] (-) TimerEvent: {}
+[4.014274] (-) TimerEvent: {}
+[4.114652] (-) TimerEvent: {}
+[4.215030] (-) TimerEvent: {}
+[4.315439] (-) TimerEvent: {}
+[4.415851] (-) TimerEvent: {}
+[4.516236] (-) TimerEvent: {}
+[4.616683] (-) TimerEvent: {}
+[4.717098] (-) TimerEvent: {}
+[4.817524] (-) TimerEvent: {}
+[4.917935] (-) TimerEvent: {}
+[5.018324] (-) TimerEvent: {}
+[5.118724] (-) TimerEvent: {}
+[5.219190] (-) TimerEvent: {}
+[5.319652] (-) TimerEvent: {}
+[5.420066] (-) TimerEvent: {}
+[5.520456] (-) TimerEvent: {}
+[5.620843] (-) TimerEvent: {}
+[5.721298] (-) TimerEvent: {}
+[5.821789] (-) TimerEvent: {}
+[5.922273] (-) TimerEvent: {}
+[6.022773] (-) TimerEvent: {}
+[6.037979] (r3plus_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/r3plus_bringup', 'build', '--build-base', '/home/sunrise/CAR_WS/build/r3plus_bringup/build', 'install', '--record', '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/r3plus_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 58481 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/usr/bin/python3', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '27', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/sunrise/CAR_WS/build/r3plus_bringup', 'SSH_CONNECTION': '192.168.3.116 58481 192.168.3.183 22', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[6.050439] (yahboomcar_ctrl) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/yahboomcar_ctrl', 'build', '--build-base', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/build', 'install', '--record', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/yahboomcar_ctrl', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 58481 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/usr/bin/python3', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '27', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl', 'SSH_CONNECTION': '192.168.3.116 58481 192.168.3.183 22', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[6.122929] (-) TimerEvent: {}
+[6.223358] (-) TimerEvent: {}
+[6.323761] (-) TimerEvent: {}
+[6.424145] (-) TimerEvent: {}
+[6.524528] (-) TimerEvent: {}
+[6.624897] (-) TimerEvent: {}
+[6.725261] (-) TimerEvent: {}
+[6.825626] (-) TimerEvent: {}
+[6.926019] (-) TimerEvent: {}
+[7.026378] (-) TimerEvent: {}
+[7.126754] (-) TimerEvent: {}
+[7.227133] (-) TimerEvent: {}
+[7.327504] (-) TimerEvent: {}
+[7.427885] (-) TimerEvent: {}
+[7.528264] (-) TimerEvent: {}
+[7.628646] (-) TimerEvent: {}
+[7.634935] (r3plus_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[7.685325] (yahboomcar_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[7.728795] (-) TimerEvent: {}
+[7.741468] (r3plus_bringup) StdoutLine: {'line': b'writing ../../build/r3plus_bringup/r3plus_bringup.egg-info/PKG-INFO\n'}
+[7.743854] (r3plus_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/r3plus_bringup/r3plus_bringup.egg-info/dependency_links.txt\n'}
+[7.745053] (r3plus_bringup) StdoutLine: {'line': b'writing entry points to ../../build/r3plus_bringup/r3plus_bringup.egg-info/entry_points.txt\n'}
+[7.746572] (r3plus_bringup) StdoutLine: {'line': b'writing requirements to ../../build/r3plus_bringup/r3plus_bringup.egg-info/requires.txt\n'}
+[7.747575] (r3plus_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/r3plus_bringup/r3plus_bringup.egg-info/top_level.txt\n'}
+[7.792157] (yahboomcar_ctrl) StdoutLine: {'line': b'writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO\n'}
+[7.794441] (yahboomcar_ctrl) StdoutLine: {'line': b'writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt\n'}
+[7.795705] (yahboomcar_ctrl) StdoutLine: {'line': b'writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt\n'}
+[7.796958] (yahboomcar_ctrl) StdoutLine: {'line': b'writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt\n'}
+[7.797928] (yahboomcar_ctrl) StdoutLine: {'line': b'writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt\n'}
+[7.828936] (-) TimerEvent: {}
+[7.929309] (-) TimerEvent: {}
+[7.967603] (r3plus_bringup) StdoutLine: {'line': b"reading manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'\n"}
+[7.975885] (r3plus_bringup) StdoutLine: {'line': b"writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'\n"}
+[7.977298] (r3plus_bringup) StdoutLine: {'line': b'running build\n'}
+[7.977931] (r3plus_bringup) StdoutLine: {'line': b'running build_py\n'}
+[7.978812] (r3plus_bringup) StdoutLine: {'line': b'copying r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup\n'}
+[7.979688] (r3plus_bringup) StdoutLine: {'line': b'copying r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup\n'}
+[7.981668] (r3plus_bringup) StdoutLine: {'line': b'running install\n'}
+[8.012541] (r3plus_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[8.016629] (yahboomcar_ctrl) StdoutLine: {'line': b"reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[8.024739] (yahboomcar_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[8.026060] (yahboomcar_ctrl) StdoutLine: {'line': b'running build\n'}
+[8.026662] (yahboomcar_ctrl) StdoutLine: {'line': b'running build_py\n'}
+[8.027585] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[8.028472] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[8.029415] (-) TimerEvent: {}
+[8.030131] (yahboomcar_ctrl) StdoutLine: {'line': b'running install\n'}
+[8.061190] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_lib\n'}
+[8.120870] (r3plus_bringup) StdoutLine: {'line': b'running install_data\n'}
+[8.122210] (r3plus_bringup) StdoutLine: {'line': b'copying launch/bringup.launch.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch\n'}
+[8.123683] (r3plus_bringup) StdoutLine: {'line': b'copying config/r3plus.yaml -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config\n'}
+[8.125075] (r3plus_bringup) StdoutLine: {'line': b'copying urdf/r3plus.urdf -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf\n'}
+[8.126525] (r3plus_bringup) StdoutLine: {'line': b'copying resource/r3plus_bringup -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages\n'}
+[8.127511] (r3plus_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.129539] (-) TimerEvent: {}
+[8.170196] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_data\n'}
+[8.171519] (yahboomcar_ctrl) StdoutLine: {'line': b'copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[8.172996] (yahboomcar_ctrl) StdoutLine: {'line': b'copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages\n'}
+[8.173957] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.229693] (-) TimerEvent: {}
+[8.241236] (r3plus_bringup) StdoutLine: {'line': b"removing '/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.242784] (r3plus_bringup) StdoutLine: {'line': b'Copying ../../build/r3plus_bringup/r3plus_bringup.egg-info to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info\n'}
+[8.247351] (r3plus_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[8.288199] (yahboomcar_ctrl) StdoutLine: {'line': b"removing '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.289937] (yahboomcar_ctrl) StdoutLine: {'line': b'Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info\n'}
+[8.294904] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_scripts\n'}
+[8.329828] (-) TimerEvent: {}
+[8.430202] (-) TimerEvent: {}
+[8.530609] (-) TimerEvent: {}
+[8.630964] (-) TimerEvent: {}
+[8.731338] (-) TimerEvent: {}
+[8.831773] (-) TimerEvent: {}
+[8.932177] (-) TimerEvent: {}
+[9.010499] (r3plus_bringup) StdoutLine: {'line': b'Installing r3plus_driver script to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/r3plus_bringup\n'}
+[9.012504] (r3plus_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log'\n"}
+[9.032330] (-) TimerEvent: {}
+[9.078490] (yahboomcar_ctrl) StdoutLine: {'line': b'Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl\n'}
+[9.080718] (yahboomcar_ctrl) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'\n"}
+[9.132522] (-) TimerEvent: {}
+[9.232981] (-) TimerEvent: {}
+[9.257539] (r3plus_bringup) CommandEnded: {'returncode': 0}
+[9.324169] (r3plus_bringup) JobEnded: {'identifier': 'r3plus_bringup', 'rc': 0}
+[9.331110] (yahboomcar_ctrl) CommandEnded: {'returncode': 0}
+[9.333079] (-) TimerEvent: {}
+[9.367042] (yahboomcar_ctrl) JobEnded: {'identifier': 'yahboomcar_ctrl', 'rc': 0}
+[9.369612] (-) EventReactorShutdown: {}

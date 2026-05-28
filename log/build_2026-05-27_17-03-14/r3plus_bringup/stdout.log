@@ -1,0 +1,36 @@
+running egg_info
+creating ../../build/r3plus_bringup/r3plus_bringup.egg-info
+writing ../../build/r3plus_bringup/r3plus_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/r3plus_bringup/r3plus_bringup.egg-info/dependency_links.txt
+writing entry points to ../../build/r3plus_bringup/r3plus_bringup.egg-info/entry_points.txt
+writing requirements to ../../build/r3plus_bringup/r3plus_bringup.egg-info/requires.txt
+writing top-level names to ../../build/r3plus_bringup/r3plus_bringup.egg-info/top_level.txt
+writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'
+reading manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup
+copying r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup
+copying r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup
+running install
+running install_lib
+creating /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup
+copying /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup
+copying /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup
+byte-compiling /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup/ackermann_driver.py to ackermann_driver.cpython-310.pyc
+running install_data
+creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch
+copying launch/bringup.launch.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch
+creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config
+copying config/r3plus.yaml -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config
+creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf
+copying urdf/r3plus.urdf -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf
+creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages
+copying resource/r3plus_bringup -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages
+running install_egg_info
+Copying ../../build/r3plus_bringup/r3plus_bringup.egg-info to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info
+running install_scripts
+Installing r3plus_driver script to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/r3plus_bringup
+writing list of installed files to '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log'

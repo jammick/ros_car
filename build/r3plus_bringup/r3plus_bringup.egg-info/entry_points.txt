@@ -1,0 +1,2 @@
+[console_scripts]
+r3plus_driver = r3plus_bringup.ackermann_driver:main

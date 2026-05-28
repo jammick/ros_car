@@ -1,0 +1,27 @@
+[7.495s] Invoking command in '/home/sunrise/CAR_WS/src/r3plus_bringup': PYTHONPATH=/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/r3plus_bringup build --build-base /home/sunrise/CAR_WS/build/r3plus_bringup/build install --record /home/sunrise/CAR_WS/build/r3plus_bringup/install.log --single-version-externally-managed install_data
+[9.196s] running egg_info
+[9.308s] writing ../../build/r3plus_bringup/r3plus_bringup.egg-info/PKG-INFO
+[9.311s] writing dependency_links to ../../build/r3plus_bringup/r3plus_bringup.egg-info/dependency_links.txt
+[9.313s] writing entry points to ../../build/r3plus_bringup/r3plus_bringup.egg-info/entry_points.txt
+[9.314s] writing requirements to ../../build/r3plus_bringup/r3plus_bringup.egg-info/requires.txt
+[9.316s] writing top-level names to ../../build/r3plus_bringup/r3plus_bringup.egg-info/top_level.txt
+[9.552s] reading manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'
+[9.561s] writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'
+[9.563s] running build
+[9.563s] running build_py
+[9.564s] copying r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup
+[9.565s] copying r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup
+[9.567s] running install
+[9.599s] running install_lib
+[9.732s] running install_data
+[9.733s] copying launch/bringup.launch.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch
+[9.742s] copying config/r3plus.yaml -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config
+[9.743s] copying urdf/r3plus.urdf -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf
+[9.746s] copying resource/r3plus_bringup -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages
+[9.747s] running install_egg_info
+[9.881s] removing '/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info' (and everything under it)
+[9.883s] Copying ../../build/r3plus_bringup/r3plus_bringup.egg-info to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info
+[9.888s] running install_scripts
+[10.820s] Installing r3plus_driver script to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/r3plus_bringup
+[10.823s] writing list of installed files to '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log'
+[11.083s] Invoked command in '/home/sunrise/CAR_WS/src/r3plus_bringup' returned '0': PYTHONPATH=/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/r3plus_bringup build --build-base /home/sunrise/CAR_WS/build/r3plus_bringup/build install --record /home/sunrise/CAR_WS/build/r3plus_bringup/install.log --single-version-externally-managed install_data

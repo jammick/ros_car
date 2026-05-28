@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>yahboomcar_ctrl</name>
+  <version>1.0.0</version>
+  <description>R3 PLUS teleoperation: keyboard and joystick control</description>
+  <maintainer email="user@example.com">R3Plus</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

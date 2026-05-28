@@ -1,0 +1,110 @@
+[0.000000] (-) TimerEvent: {}
+[0.000673] (-) JobUnselected: {'identifier': 'r3plus_bringup'}
+[0.001720] (yahboomcar_ctrl) JobQueued: {'identifier': 'yahboomcar_ctrl', 'dependencies': OrderedDict()}
+[0.002677] (yahboomcar_ctrl) JobStarted: {'identifier': 'yahboomcar_ctrl'}
+[0.098099] (-) TimerEvent: {}
+[0.198493] (-) TimerEvent: {}
+[0.298852] (-) TimerEvent: {}
+[0.399261] (-) TimerEvent: {}
+[0.499657] (-) TimerEvent: {}
+[0.600026] (-) TimerEvent: {}
+[0.700376] (-) TimerEvent: {}
+[0.800711] (-) TimerEvent: {}
+[0.901066] (-) TimerEvent: {}
+[1.001425] (-) TimerEvent: {}
+[1.101763] (-) TimerEvent: {}
+[1.202162] (-) TimerEvent: {}
+[1.302616] (-) TimerEvent: {}
+[1.403074] (-) TimerEvent: {}
+[1.503486] (-) TimerEvent: {}
+[1.603830] (-) TimerEvent: {}
+[1.704183] (-) TimerEvent: {}
+[1.804553] (-) TimerEvent: {}
+[1.905049] (-) TimerEvent: {}
+[2.005445] (-) TimerEvent: {}
+[2.105834] (-) TimerEvent: {}
+[2.206216] (-) TimerEvent: {}
+[2.306620] (-) TimerEvent: {}
+[2.407054] (-) TimerEvent: {}
+[2.507442] (-) TimerEvent: {}
+[2.607841] (-) TimerEvent: {}
+[2.708215] (-) TimerEvent: {}
+[2.808592] (-) TimerEvent: {}
+[2.908990] (-) TimerEvent: {}
+[3.009357] (-) TimerEvent: {}
+[3.109703] (-) TimerEvent: {}
+[3.210050] (-) TimerEvent: {}
+[3.310411] (-) TimerEvent: {}
+[3.410833] (-) TimerEvent: {}
+[3.511215] (-) TimerEvent: {}
+[3.611573] (-) TimerEvent: {}
+[3.711938] (-) TimerEvent: {}
+[3.812305] (-) TimerEvent: {}
+[3.912682] (-) TimerEvent: {}
+[4.013056] (-) TimerEvent: {}
+[4.113423] (-) TimerEvent: {}
+[4.213849] (-) TimerEvent: {}
+[4.314274] (-) TimerEvent: {}
+[4.414735] (-) TimerEvent: {}
+[4.515276] (-) TimerEvent: {}
+[4.615827] (-) TimerEvent: {}
+[4.716312] (-) TimerEvent: {}
+[4.806509] (yahboomcar_ctrl) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/yahboomcar_ctrl', 'build', '--build-base', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/build', 'install', '--record', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/yahboomcar_ctrl', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 50675 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/usr/bin/python3', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '8', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl', 'SSH_CONNECTION': '192.168.3.116 50675 192.168.3.183 22', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[4.816439] (-) TimerEvent: {}
+[4.916820] (-) TimerEvent: {}
+[5.017220] (-) TimerEvent: {}
+[5.117602] (-) TimerEvent: {}
+[5.217968] (-) TimerEvent: {}
+[5.318360] (-) TimerEvent: {}
+[5.418772] (-) TimerEvent: {}
+[5.519191] (-) TimerEvent: {}
+[5.619586] (-) TimerEvent: {}
+[5.719972] (-) TimerEvent: {}
+[5.820360] (-) TimerEvent: {}
+[5.920774] (-) TimerEvent: {}
+[6.021183] (-) TimerEvent: {}
+[6.121579] (-) TimerEvent: {}
+[6.221969] (-) TimerEvent: {}
+[6.322359] (-) TimerEvent: {}
+[6.370672] (yahboomcar_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[6.422518] (-) TimerEvent: {}
+[6.475275] (yahboomcar_ctrl) StdoutLine: {'line': b'writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO\n'}
+[6.477522] (yahboomcar_ctrl) StdoutLine: {'line': b'writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt\n'}
+[6.478707] (yahboomcar_ctrl) StdoutLine: {'line': b'writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt\n'}
+[6.479797] (yahboomcar_ctrl) StdoutLine: {'line': b'writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt\n'}
+[6.480602] (yahboomcar_ctrl) StdoutLine: {'line': b'writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt\n'}
+[6.522667] (-) TimerEvent: {}
+[6.623050] (-) TimerEvent: {}
+[6.697706] (yahboomcar_ctrl) StdoutLine: {'line': b"reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[6.706567] (yahboomcar_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[6.707767] (yahboomcar_ctrl) StdoutLine: {'line': b'running build\n'}
+[6.708255] (yahboomcar_ctrl) StdoutLine: {'line': b'running build_py\n'}
+[6.708998] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[6.710851] (yahboomcar_ctrl) StdoutLine: {'line': b'running install\n'}
+[6.723161] (-) TimerEvent: {}
+[6.740529] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_lib\n'}
+[6.823323] (-) TimerEvent: {}
+[6.848807] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_data\n'}
+[6.849955] (yahboomcar_ctrl) StdoutLine: {'line': b'copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[6.852132] (yahboomcar_ctrl) StdoutLine: {'line': b'copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages\n'}
+[6.852963] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.923481] (-) TimerEvent: {}
+[6.965217] (yahboomcar_ctrl) StdoutLine: {'line': b"removing '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.966699] (yahboomcar_ctrl) StdoutLine: {'line': b'Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info\n'}
+[6.972108] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_scripts\n'}
+[7.023633] (-) TimerEvent: {}
+[7.124025] (-) TimerEvent: {}
+[7.224409] (-) TimerEvent: {}
+[7.324813] (-) TimerEvent: {}
+[7.425220] (-) TimerEvent: {}
+[7.525622] (-) TimerEvent: {}
+[7.626017] (-) TimerEvent: {}
+[7.725163] (yahboomcar_ctrl) StdoutLine: {'line': b'Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl\n'}
+[7.726117] (-) TimerEvent: {}
+[7.726993] (yahboomcar_ctrl) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'\n"}
+[7.826334] (-) TimerEvent: {}
+[7.926838] (-) TimerEvent: {}
+[7.956150] (yahboomcar_ctrl) CommandEnded: {'returncode': 0}
+[8.027212] (-) TimerEvent: {}
+[8.090480] (yahboomcar_ctrl) JobEnded: {'identifier': 'yahboomcar_ctrl', 'rc': 0}
+[8.093295] (-) EventReactorShutdown: {}

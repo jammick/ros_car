@@ -1,0 +1,163 @@
+[0.000000] (-) TimerEvent: {}
+[0.001830] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.003732] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.005065] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.006645] (-) JobUnselected: {'identifier': 'r3plus_bringup'}
+[0.007237] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.007593] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.007792] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.007954] (yahboomcar_ctrl) JobQueued: {'identifier': 'yahboomcar_ctrl', 'dependencies': OrderedDict()}
+[0.008109] (yahboomcar_ctrl) JobStarted: {'identifier': 'yahboomcar_ctrl'}
+[0.098311] (-) TimerEvent: {}
+[0.199572] (-) TimerEvent: {}
+[0.300511] (-) TimerEvent: {}
+[0.401888] (-) TimerEvent: {}
+[0.503127] (-) TimerEvent: {}
+[0.604459] (-) TimerEvent: {}
+[0.705456] (-) TimerEvent: {}
+[0.806609] (-) TimerEvent: {}
+[0.907672] (-) TimerEvent: {}
+[1.009051] (-) TimerEvent: {}
+[1.110087] (-) TimerEvent: {}
+[1.211108] (-) TimerEvent: {}
+[1.312420] (-) TimerEvent: {}
+[1.413515] (-) TimerEvent: {}
+[1.514607] (-) TimerEvent: {}
+[1.615721] (-) TimerEvent: {}
+[1.716865] (-) TimerEvent: {}
+[1.817998] (-) TimerEvent: {}
+[1.919432] (-) TimerEvent: {}
+[2.020430] (-) TimerEvent: {}
+[2.121510] (-) TimerEvent: {}
+[2.222621] (-) TimerEvent: {}
+[2.326762] (-) TimerEvent: {}
+[2.428155] (-) TimerEvent: {}
+[2.529552] (-) TimerEvent: {}
+[2.630632] (-) TimerEvent: {}
+[2.731783] (-) TimerEvent: {}
+[2.832768] (-) TimerEvent: {}
+[2.933845] (-) TimerEvent: {}
+[3.034906] (-) TimerEvent: {}
+[3.136186] (-) TimerEvent: {}
+[3.237223] (-) TimerEvent: {}
+[3.338164] (-) TimerEvent: {}
+[3.439135] (-) TimerEvent: {}
+[3.540460] (-) TimerEvent: {}
+[3.641434] (-) TimerEvent: {}
+[3.742739] (-) TimerEvent: {}
+[3.843839] (-) TimerEvent: {}
+[3.944801] (-) TimerEvent: {}
+[4.046751] (-) TimerEvent: {}
+[4.150436] (-) TimerEvent: {}
+[4.251491] (-) TimerEvent: {}
+[4.352529] (-) TimerEvent: {}
+[4.453557] (-) TimerEvent: {}
+[4.554426] (-) TimerEvent: {}
+[4.655335] (-) TimerEvent: {}
+[4.756212] (-) TimerEvent: {}
+[4.857213] (-) TimerEvent: {}
+[4.958235] (-) TimerEvent: {}
+[5.059306] (-) TimerEvent: {}
+[5.160338] (-) TimerEvent: {}
+[5.261674] (-) TimerEvent: {}
+[5.362595] (-) TimerEvent: {}
+[5.463609] (-) TimerEvent: {}
+[5.564496] (-) TimerEvent: {}
+[5.665458] (-) TimerEvent: {}
+[5.766720] (-) TimerEvent: {}
+[5.867698] (-) TimerEvent: {}
+[5.968756] (-) TimerEvent: {}
+[6.069869] (-) TimerEvent: {}
+[6.170993] (-) TimerEvent: {}
+[6.271965] (-) TimerEvent: {}
+[6.372984] (-) TimerEvent: {}
+[6.474026] (-) TimerEvent: {}
+[6.574966] (-) TimerEvent: {}
+[6.675947] (-) TimerEvent: {}
+[6.777079] (-) TimerEvent: {}
+[6.867963] (yahboomcar_ctrl) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/yahboomcar_ctrl', 'build', '--build-base', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/build', 'install', '--record', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/yahboomcar_ctrl', 'env': {'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/product.json', 'ARCH': 'aarch64', 'SERVER_PACKAGE_NAME': 'Trae-linux-arm64-1155311451650_1.tar.gz', 'AI_AGENT': 'TRAE', 'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 34838 22', 'LC_TIME': 'en_US.UTF-8', 'DISTRO_COMMIT': '78f9592999aa7de189380ea552dd24807440dbb6', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/sunrise/.trae-server/manager-logs/1779898294160_849413', 'SCRIPT_ID': 'b2aa6ae400d29d1d9d942491', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'BROWSER': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/helpers/browser.sh', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise/CAR_WS', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-1ad9fcb8-e9d4-4e3e-a4c1-d8c66599bf3e.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/78f9592999aa7de189380ea552dd24807440dbb6/linux-debian10/', 'LC_MONETARY': 'en_US.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/node', 'TRAE_AI_SHELL_ID': '3', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-04c8f8e0-02d1-494d-8fcd-19eee4e3fba7', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TRAE_JWT_TOKEN_PATH': '/home/sunrise/.trae/trae-jwt-token', 'TRAE_SANDBOX_STORAGE_PATH': '/home/sunrise/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', 'SAFE_RM_DENIED_PATH': '/home/sunrise/CAR_WS/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '12', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/sunrise/.trae-server/manager-logs/1779898294160_849413/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'ROS_LOCALHOST_ONLY': '0', 'AHA_RUNTIME_DIR': '/home/sunrise/.trae-server/socks/82608/78f9592', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/sunrise/.trae-server', 'PATH': '/opt/ros/humble/bin:/home/sunrise/.trae-server/tools/trae-gopls/current:/home/sunrise/.trae-server/sdks/workspaces/13553944/versions/node/current:/home/sunrise/.trae-server/sdks/versions/node/current:/home/sunrise/.trae-server/tools/trae-gopls/current:/home/sunrise/.trae-server/sdks/workspaces/13553944/versions/node/current:/home/sunrise/.trae-server/sdks/versions/node/current:/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/bin/remote-cli:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'LC_ADDRESS': 'en_US.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/sunrise/.trae-server/bin/stable-78f9592999aa7de189380ea552dd24807440dbb6-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/sunrise/.trae-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-192dea0945d3f13a.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/sunrise/.trae-server/data/User/workspaceStorage/1355394486dbb9b1bc5e28e3c9dce9e7/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.pid', 'LC_TELEPHONE': 'en_US.UTF-8', 'TRAE_SANDBOX_CONFIG_NAME': '6a16b560a3d5f1e18a895c74', 'SERVER_LOGS_DIR': '/home/sunrise/.trae-server/logs', 'TRAE_BRAND_NAME': 'Trae', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-1f6a8551fc.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'en_US.UTF-8', '__trae_PS1': '\\n(TraeAI-3) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'SERVER_LOGFILE': '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.log', 'LC_MEASUREMENT': 'en_US.UTF-8', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_7ae171a8-966a-4368-a5c8-53cf2815d9b6.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'LC_IDENTIFICATION': 'en_US.UTF-8', 'SERVER_TOKENFILE': '/home/sunrise/.trae-server/.stable-78f9592999aa7de189380ea552dd24807440dbb6-c66d948b.token', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/sunrise/.trae-server/extensions', 'PWD': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl', 'LC_ALL': 'en_US.UTF-8', 'SAFE_RM_ALLOWED_PATH': '/home/sunrise/CAR_WS:/home/sunrise/.trae-server/ai-agent/hooks_env:/tmp:/home/sunrise/.cache:/home/sunrise/.local/lib:/home/sunrise/.local/bin:/home/sunrise/.local/share:/home/sunrise/.npm:/home/sunrise/.dotnet:/home/sunrise/.bash_history', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.3.116 34838 192.168.3.183 22', 'SERVER_ARCH': 'arm64', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-47a86b95-7e9c-4e9d-8ccc-9c2d8f0c2495', 'LC_NUMERIC': 'en_US.UTF-8', 'LC_PAPER': 'en_US.UTF-8', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-27818718-40cb-4de0-bb1a-ded0949ae97c', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/sunrise/.trae-server', 'REMOTE_VERSION': '1155311451650_1'}, 'shell': False}
+[6.877800] (-) TimerEvent: {}
+[6.983597] (-) TimerEvent: {}
+[7.084535] (-) TimerEvent: {}
+[7.186131] (-) TimerEvent: {}
+[7.287038] (-) TimerEvent: {}
+[7.387979] (-) TimerEvent: {}
+[7.488940] (-) TimerEvent: {}
+[7.589852] (-) TimerEvent: {}
+[7.690748] (-) TimerEvent: {}
+[7.791739] (-) TimerEvent: {}
+[7.892614] (-) TimerEvent: {}
+[7.993578] (-) TimerEvent: {}
+[8.094554] (-) TimerEvent: {}
+[8.195434] (-) TimerEvent: {}
+[8.296292] (-) TimerEvent: {}
+[8.397185] (-) TimerEvent: {}
+[8.498273] (-) TimerEvent: {}
+[8.599462] (-) TimerEvent: {}
+[8.700403] (-) TimerEvent: {}
+[8.801401] (-) TimerEvent: {}
+[8.902295] (-) TimerEvent: {}
+[9.003223] (-) TimerEvent: {}
+[9.104129] (-) TimerEvent: {}
+[9.205056] (-) TimerEvent: {}
+[9.306142] (-) TimerEvent: {}
+[9.402980] (yahboomcar_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[9.406685] (-) TimerEvent: {}
+[9.507644] (-) TimerEvent: {}
+[9.589361] (yahboomcar_ctrl) StdoutLine: {'line': b'writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO\n'}
+[9.592745] (yahboomcar_ctrl) StdoutLine: {'line': b'writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt\n'}
+[9.594726] (yahboomcar_ctrl) StdoutLine: {'line': b'writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt\n'}
+[9.596543] (yahboomcar_ctrl) StdoutLine: {'line': b'writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt\n'}
+[9.597821] (yahboomcar_ctrl) StdoutLine: {'line': b'writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt\n'}
+[9.607861] (-) TimerEvent: {}
+[9.708820] (-) TimerEvent: {}
+[9.809893] (-) TimerEvent: {}
+[9.911294] (-) TimerEvent: {}
+[10.014222] (-) TimerEvent: {}
+[10.015308] (yahboomcar_ctrl) StdoutLine: {'line': b"reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[10.026570] (yahboomcar_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[10.027719] (yahboomcar_ctrl) StdoutLine: {'line': b'running build\n'}
+[10.029173] (yahboomcar_ctrl) StdoutLine: {'line': b'running build_py\n'}
+[10.030152] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[10.031661] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[10.034649] (yahboomcar_ctrl) StdoutLine: {'line': b'running install\n'}
+[10.078269] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_lib\n'}
+[10.114595] (-) TimerEvent: {}
+[10.215707] (-) TimerEvent: {}
+[10.283726] (yahboomcar_ctrl) StdoutLine: {'line': b'copying /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl\n'}
+[10.287695] (yahboomcar_ctrl) StdoutLine: {'line': b'byte-compiling /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl/keyboard_teleop.py to keyboard_teleop.cpython-310.pyc\n'}
+[10.296124] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_data\n'}
+[10.298274] (yahboomcar_ctrl) StdoutLine: {'line': b'copying launch/all_sensors.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[10.299887] (yahboomcar_ctrl) StdoutLine: {'line': b'copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[10.301947] (yahboomcar_ctrl) StdoutLine: {'line': b'copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages\n'}
+[10.303211] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.315871] (-) TimerEvent: {}
+[10.416898] (-) TimerEvent: {}
+[10.512190] (yahboomcar_ctrl) StdoutLine: {'line': b"removing '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[10.515916] (yahboomcar_ctrl) StdoutLine: {'line': b'Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info\n'}
+[10.517051] (-) TimerEvent: {}
+[10.524270] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_scripts\n'}
+[10.617267] (-) TimerEvent: {}
+[10.718766] (-) TimerEvent: {}
+[10.819935] (-) TimerEvent: {}
+[10.921779] (-) TimerEvent: {}
+[11.022988] (-) TimerEvent: {}
+[11.123961] (-) TimerEvent: {}
+[11.224877] (-) TimerEvent: {}
+[11.325799] (-) TimerEvent: {}
+[11.426740] (-) TimerEvent: {}
+[11.527697] (-) TimerEvent: {}
+[11.628617] (-) TimerEvent: {}
+[11.729588] (-) TimerEvent: {}
+[11.832496] (-) TimerEvent: {}
+[11.933577] (-) TimerEvent: {}
+[12.022675] (yahboomcar_ctrl) StdoutLine: {'line': b'Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl\n'}
+[12.025928] (yahboomcar_ctrl) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'\n"}
+[12.033864] (-) TimerEvent: {}
+[12.135069] (-) TimerEvent: {}
+[12.236046] (-) TimerEvent: {}
+[12.327870] (yahboomcar_ctrl) CommandEnded: {'returncode': 0}
+[12.336298] (-) TimerEvent: {}
+[12.437418] (-) TimerEvent: {}
+[12.442779] (yahboomcar_ctrl) JobEnded: {'identifier': 'yahboomcar_ctrl', 'rc': 0}
+[12.448554] (-) EventReactorShutdown: {}

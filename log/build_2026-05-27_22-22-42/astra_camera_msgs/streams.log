@@ -1,0 +1,499 @@
+[0.159s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs
+[3.265s] -- The C compiler identification is GNU 11.2.0
+[3.267s] -- The CXX compiler identification is GNU 11.2.0
+[3.270s] -- Detecting C compiler ABI info
+[3.271s] -- Detecting C compiler ABI info - done
+[3.274s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.276s] -- Detecting C compile features
+[3.279s] -- Detecting C compile features - done
+[3.280s] -- Detecting CXX compiler ABI info
+[3.281s] -- Detecting CXX compiler ABI info - done
+[3.281s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.282s] -- Detecting CXX compile features
+[3.283s] -- Detecting CXX compile features - done
+[3.283s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.761s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.376s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[5.395s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.432s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.683s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.909s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[8.859s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[10.962s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.491s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[13.641s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[13.664s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[13.860s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[13.860s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[13.861s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[13.861s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[13.995s] -- Found PythonExtra: .so  
+[14.511s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[14.627s] -- Added test 'copyright' to check source files copyright and LICENSE
+[14.758s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[14.762s] -- Configured cppcheck include dirs: 
+[14.762s] -- Configured cppcheck exclude dirs and/or files: 
+[14.891s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[14.891s] -- Configured cpplint exclude dirs and/or files: 
+[14.911s] -- Added test 'flake8' to check Python code syntax and style conventions
+[14.947s] -- Added test 'lint_cmake' to check CMake code style
+[14.966s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[15.101s] -- Added test 'uncrustify' to check C / C++ code style
+[15.102s] -- Configured uncrustify additional arguments: 
+[15.121s] -- Added test 'xmllint' to check XML markup files
+[15.210s] -- Configuring done
+[15.493s] -- Generating done
+[15.573s] -- Build files have been written to: /home/sunrise/CAR_WS/build/astra_camera_msgs
+[15.650s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sunrise/CAR_WS/src/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/sunrise/CAR_WS/install/astra_camera_msgs
+[15.657s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera_msgs -- -j8 -l8
+[15.852s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[15.902s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[15.933s] [  2%] Built target ament_cmake_python_copy_astra_camera_msgs
+[17.312s] running egg_info
+[17.427s] creating astra_camera_msgs.egg-info
+[17.428s] writing astra_camera_msgs.egg-info/PKG-INFO
+[17.430s] writing dependency_links to astra_camera_msgs.egg-info/dependency_links.txt
+[17.431s] writing top-level names to astra_camera_msgs.egg-info/top_level.txt
+[17.432s] writing manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'
+[17.768s] reading manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'
+[17.796s] writing manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'
+[18.027s] [  2%] Built target ament_cmake_python_build_astra_camera_msgs_egg
+[22.712s] [  3%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/device_info__functions.c.o[0m
+[22.728s] [  4%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/extrinsics__functions.c.o[0m
+[22.755s] [  5%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/metadata__functions.c.o[0m
+[22.763s] [  6%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_device_info__functions.c.o[0m
+[22.770s] [  7%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_camera_info__functions.c.o[0m
+[22.780s] [  8%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_camera_params__functions.c.o[0m
+[22.786s] [  9%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_int32__functions.c.o[0m
+[22.808s] [  9%] Built target astra_camera_msgs__cpp
+[22.876s] [ 10%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[23.064s] [ 11%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_string__functions.c.o[0m
+[23.076s] [ 12%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/set_int32__functions.c.o[0m
+[23.118s] [ 13%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[23.138s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[23.419s] [ 15%] [32m[1mLinking C shared library libastra_camera_msgs__rosidl_generator_c.so[0m
+[23.665s] [ 15%] Built target astra_camera_msgs__rosidl_generator_c
+[23.714s] [ 18%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[23.715s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[23.716s] [ 18%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[27.347s] [ 20%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/device_info__type_support.cpp.o[0m
+[27.350s] [ 21%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/metadata__type_support.cpp.o[0m
+[27.352s] [ 22%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/extrinsics__type_support.cpp.o[0m
+[28.396s] [ 23%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/device_info__type_support.cpp.o[0m
+[28.578s] [ 24%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/extrinsics__type_support.cpp.o[0m
+[28.744s] [ 25%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/metadata__type_support.cpp.o[0m
+[28.912s] [ 26%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_device_info__type_support.cpp.o[0m
+[29.113s] [ 27%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_camera_info__type_support.cpp.o[0m
+[29.185s] [ 28%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/device_info__type_support.cpp.o[0m
+[29.314s] [ 29%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_camera_params__type_support.cpp.o[0m
+[29.451s] [ 30%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/extrinsics__type_support.cpp.o[0m
+[29.471s] [ 31%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/metadata__type_support.cpp.o[0m
+[29.498s] [ 32%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_int32__type_support.cpp.o[0m
+[29.522s] [ 33%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_device_info__type_support.cpp.o[0m
+[29.693s] [ 34%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_string__type_support.cpp.o[0m
+[29.941s] [ 35%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/set_int32__type_support.cpp.o[0m
+[30.065s] [ 36%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/device_info__type_support.c.o[0m
+[30.312s] [ 37%] [32m[1mLinking CXX shared library libastra_camera_msgs__rosidl_typesupport_c.so[0m
+[30.404s] [ 38%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/device_info__type_support.cpp.o[0m
+[30.418s] [ 40%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/extrinsics__type_support.c.o[0m
+[30.563s] [ 41%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/device_info__type_support_c.cpp.o[0m
+[30.647s] [ 41%] Built target astra_camera_msgs__rosidl_typesupport_c
+[30.652s] [ 42%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/metadata__type_support.c.o[0m
+[30.697s] [ 43%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_device_info__type_support.c.o[0m
+[30.888s] [ 44%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_camera_info__type_support.c.o[0m
+[31.001s] [ 45%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_camera_params__type_support.c.o[0m
+[31.164s] [ 46%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_int32__type_support.c.o[0m
+[31.301s] [ 47%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_string__type_support.c.o[0m
+[31.384s] [ 48%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/set_int32__type_support.c.o[0m
+[31.541s] [ 49%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_device_info__type_support.cpp.o[0m
+[31.605s] [ 50%] [32m[1mLinking C shared library libastra_camera_msgs__rosidl_typesupport_introspection_c.so[0m
+[31.755s] [ 51%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_camera_info__type_support.cpp.o[0m
+[31.813s] [ 51%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c
+[31.860s] [ 52%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_camera_params__type_support.cpp.o[0m
+[32.235s] [ 53%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_int32__type_support.cpp.o[0m
+[32.409s] [ 54%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_camera_info__type_support.cpp.o[0m
+[32.723s] [ 55%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_camera_params__type_support.cpp.o[0m
+[33.150s] [ 56%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/extrinsics__type_support_c.cpp.o[0m
+[33.886s] [ 57%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_string__type_support.cpp.o[0m
+[34.004s] [ 58%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/extrinsics__type_support.cpp.o[0m
+[34.186s] [ 60%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/metadata__type_support.cpp.o[0m
+[34.357s] [ 61%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_device_info__type_support.cpp.o[0m
+[34.877s] [ 62%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_camera_info__type_support.cpp.o[0m
+[35.897s] [ 63%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_int32__type_support.cpp.o[0m
+[35.924s] [ 64%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/metadata__type_support_c.cpp.o[0m
+[36.147s] [ 65%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_string__type_support.cpp.o[0m
+[36.197s] [ 66%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/set_int32__type_support.cpp.o[0m
+[37.367s] [ 67%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_camera_params__type_support.cpp.o[0m
+[37.657s] [ 68%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_device_info__type_support_c.cpp.o[0m
+[37.889s] [ 69%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_camera_info__type_support_c.cpp.o[0m
+[38.061s] [ 70%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_camera_params__type_support_c.cpp.o[0m
+[38.169s] [ 71%] [32m[1mLinking CXX shared library libastra_camera_msgs__rosidl_typesupport_cpp.so[0m
+[38.418s] [ 71%] Built target astra_camera_msgs__rosidl_typesupport_cpp
+[38.433s] [ 72%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_int32__type_support.cpp.o[0m
+[38.462s] [ 73%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_string__type_support.cpp.o[0m
+[38.954s] [ 74%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/set_int32__type_support.cpp.o[0m
+[39.057s] [ 75%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/set_int32__type_support.cpp.o[0m
+[40.676s] [ 76%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_int32__type_support_c.cpp.o[0m
+[40.876s] [ 77%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_string__type_support_c.cpp.o[0m
+[40.908s] [ 78%] [32mBuilding CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/set_int32__type_support_c.cpp.o[0m
+[42.143s] [ 80%] [32m[1mLinking CXX shared library libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[42.280s] [ 81%] [32m[1mLinking CXX shared library libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[42.679s] [ 81%] Built target astra_camera_msgs__rosidl_typesupport_introspection_cpp
+[42.826s] [ 81%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_cpp
+[43.223s] [ 82%] [32m[1mLinking CXX shared library libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[43.717s] [ 82%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c
+[43.817s] [ 82%] Built target astra_camera_msgs
+[43.912s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[55.559s] [ 83%] Built target astra_camera_msgs__py
+[55.659s] [ 85%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_camera_params_s.c.o[0m
+[55.660s] [ 87%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_device_info_s.c.o[0m
+[55.661s] [ 87%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_int32_s.c.o[0m
+[55.662s] [ 88%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_camera_info_s.c.o[0m
+[55.663s] [ 89%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_string_s.c.o[0m
+[55.664s] [ 90%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_metadata_s.c.o[0m
+[55.665s] [ 91%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_device_info_s.c.o[0m
+[55.666s] [ 91%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_extrinsics_s.c.o[0m
+[56.423s] [ 92%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_set_int32_s.c.o[0m
+[57.087s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/astra_camera_msgs/libastra_camera_msgs__rosidl_generator_py.so[0m
+[57.366s] [ 93%] Built target astra_camera_msgs__rosidl_generator_py
+[57.462s] [ 96%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[57.463s] [ 96%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[57.463s] [ 96%] [32mBuilding C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[58.340s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[58.341s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[58.357s] [100%] [32m[1mLinking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[58.638s] [100%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c__pyext
+[58.639s] [100%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c__pyext
+[58.648s] [100%] Built target astra_camera_msgs__rosidl_typesupport_c__pyext
+[58.717s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sunrise/CAR_WS/build/astra_camera_msgs -- -j8 -l8
+[58.724s] Invoking command in '/home/sunrise/CAR_WS/build/astra_camera_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera_msgs
+[58.766s] -- Install configuration: ""
+[58.767s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/astra_camera_msgs
+[58.768s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.768s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.769s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.h
+[58.769s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.h
+[58.770s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.h
+[58.770s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.h
+[58.771s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.772s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__functions.h
+[58.773s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__functions.c
+[58.773s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__functions.h
+[58.774s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__functions.c
+[58.774s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__functions.h
+[58.775s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.h
+[58.775s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__functions.c
+[58.776s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__functions.h
+[58.776s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.h
+[58.777s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.h
+[58.777s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.h
+[58.778s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.h
+[58.778s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.h
+[58.779s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.h
+[58.780s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__functions.c
+[58.780s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.h
+[58.781s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__functions.h
+[58.781s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.h
+[58.782s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.h
+[58.782s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.h
+[58.783s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__functions.h
+[58.783s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.h
+[58.784s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__functions.c
+[58.784s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__functions.c
+[58.785s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.h
+[58.786s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.h
+[58.786s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.787s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.787s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__functions.h
+[58.788s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.h
+[58.788s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.h
+[58.789s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__functions.c
+[58.789s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__functions.c
+[58.790s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__functions.c
+[58.790s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.h
+[58.791s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.h
+[58.791s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.h
+[58.792s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__functions.h
+[58.792s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__functions.h
+[58.793s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.h
+[58.793s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.h
+[58.794s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.h
+[58.794s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_c__visibility_control.h
+[58.795s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.h
+[58.795s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.sh
+[58.796s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.dsv
+[58.796s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_c.so
+[58.797s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_c.so" to ""
+[58.797s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.798s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.798s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.799s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_c.h
+[58.799s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_c.h
+[58.800s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_c.h
+[58.801s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_c.h
+[58.801s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_c.h
+[58.802s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_c.h
+[58.802s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.803s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.803s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_c.h
+[58.804s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h
+[58.804s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h
+[58.805s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[58.805s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so
+[58.806s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[58.807s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.807s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.808s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.808s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.c
+[58.809s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.c
+[58.809s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.c
+[58.810s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_c.h
+[58.810s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_c.h
+[58.811s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_c.h
+[58.811s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.c
+[58.812s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.c
+[58.812s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_c.h
+[58.813s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_c.h
+[58.813s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_c.h
+[58.814s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.c
+[58.814s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.815s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.815s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_c.h
+[58.816s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.c
+[58.816s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h
+[58.817s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h
+[58.817s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.c
+[58.818s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.c
+[58.818s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[58.819s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_c.so
+[58.819s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_c.so" to ""
+[58.820s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_c.so
+[58.821s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_c.so" to ""
+[58.821s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.822s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.822s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.hpp
+[58.823s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.hpp
+[58.823s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.hpp
+[58.824s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.824s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.hpp
+[58.825s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__traits.hpp
+[58.825s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__builder.hpp
+[58.826s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__builder.hpp
+[58.826s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__traits.hpp
+[58.827s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.hpp
+[58.827s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__traits.hpp
+[58.828s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__traits.hpp
+[58.828s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.hpp
+[58.829s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.hpp
+[58.830s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__builder.hpp
+[58.830s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__builder.hpp
+[58.831s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__builder.hpp
+[58.831s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.hpp
+[58.832s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.hpp
+[58.832s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.hpp
+[58.833s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.hpp
+[58.834s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.hpp
+[58.834s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.hpp
+[58.835s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__traits.hpp
+[58.835s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.hpp
+[58.835s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.hpp
+[58.836s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__builder.hpp
+[58.837s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__traits.hpp
+[58.837s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.hpp
+[58.838s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.hpp
+[58.838s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.hpp
+[58.839s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.839s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.hpp
+[58.840s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.hpp
+[58.840s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.hpp
+[58.841s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.841s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.hpp
+[58.842s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__traits.hpp
+[58.842s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__builder.hpp
+[58.843s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.hpp
+[58.843s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__builder.hpp
+[58.844s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__builder.hpp
+[58.844s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.hpp
+[58.845s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.hpp
+[58.845s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__traits.hpp
+[58.846s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.hpp
+[58.847s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__traits.hpp
+[58.847s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.hpp
+[58.848s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[58.848s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.849s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.849s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.850s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_cpp.hpp
+[58.850s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_cpp.hpp
+[58.851s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_cpp.hpp
+[58.851s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_cpp.hpp
+[58.852s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_cpp.hpp
+[58.852s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_cpp.hpp
+[58.853s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/dds_fastrtps
+[58.853s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.854s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[58.854s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.855s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp
+[58.855s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/dds_fastrtps
+[58.856s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp
+[58.856s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp
+[58.857s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so
+[58.858s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[58.858s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs
+[58.859s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv
+[58.859s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail
+[58.860s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.cpp
+[58.860s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_cpp.hpp
+[58.861s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_cpp.hpp
+[58.861s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_cpp.hpp
+[58.862s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.cpp
+[58.862s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.cpp
+[58.863s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.cpp
+[58.863s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_cpp.hpp
+[58.864s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_cpp.hpp
+[58.864s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.cpp
+[58.865s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_cpp.hpp
+[58.865s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.cpp
+[58.866s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg
+[58.866s] -- Up-to-date: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail
+[58.867s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp
+[58.867s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.cpp
+[58.868s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_cpp.hpp
+[58.868s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.cpp
+[58.869s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp
+[58.869s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.cpp
+[58.870s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so
+[58.870s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[58.871s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_cpp.so
+[58.872s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_cpp.so" to ""
+[58.872s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.sh
+[58.873s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.dsv
+[58.873s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info
+[58.874s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/top_level.txt
+[58.874s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/dependency_links.txt
+[58.875s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/PKG-INFO
+[58.875s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/SOURCES.txt
+[58.876s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs
+[58.876s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[58.877s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/libastra_camera_msgs__rosidl_generator_py.so
+[58.877s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv
+[58.878s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params.py
+[58.878s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/__init__.py
+[58.879s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info_s.c
+[58.880s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32_s.c
+[58.880s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info.py
+[58.881s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32.py
+[58.881s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32_s.c
+[58.882s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params_s.c
+[58.882s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info_s.c
+[58.883s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info.py
+[58.883s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string.py
+[58.884s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32.py
+[58.884s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string_s.c
+[58.885s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg
+[58.885s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info.py
+[58.886s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/__init__.py
+[58.886s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics.py
+[58.887s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info_s.c
+[58.887s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata.py
+[58.888s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata_s.c
+[58.888s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics_s.c
+[58.889s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[58.889s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/__init__.py
+[58.890s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_c.c
+[58.890s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[58.891s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[58.891s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[59.168s] Listing '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs'...
+[59.168s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/__init__.py'...
+[59.169s] Listing '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg'...
+[59.169s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/__init__.py'...
+[59.170s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info.py'...
+[59.170s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics.py'...
+[59.171s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata.py'...
+[59.171s] Listing '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv'...
+[59.171s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/__init__.py'...
+[59.172s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info.py'...
+[59.173s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params.py'...
+[59.173s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info.py'...
+[59.174s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32.py'...
+[59.174s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string.py'...
+[59.175s] Compiling '/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32.py'...
+[59.212s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[59.214s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[59.215s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[59.216s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[59.217s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[59.219s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[59.220s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_py.so
+[59.222s] -- Set runtime path of "/home/sunrise/CAR_WS/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_py.so" to ""
+[59.222s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.idl
+[59.223s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.idl
+[59.223s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.idl
+[59.224s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.idl
+[59.225s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.idl
+[59.225s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.idl
+[59.226s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.idl
+[59.227s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.idl
+[59.227s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.idl
+[59.228s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.msg
+[59.228s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.msg
+[59.229s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.msg
+[59.229s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.srv
+[59.230s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Request.msg
+[59.231s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Response.msg
+[59.231s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.srv
+[59.232s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Request.msg
+[59.233s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Response.msg
+[59.233s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.srv
+[59.234s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Request.msg
+[59.234s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Response.msg
+[59.235s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.srv
+[59.236s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Request.msg
+[59.236s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Response.msg
+[59.237s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.srv
+[59.237s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Request.msg
+[59.238s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Response.msg
+[59.239s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.srv
+[59.239s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Request.msg
+[59.240s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Response.msg
+[59.241s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/ament_index/resource_index/package_run_dependencies/astra_camera_msgs
+[59.242s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/ament_index/resource_index/parent_prefix_path/astra_camera_msgs
+[59.242s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.sh
+[59.243s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.dsv
+[59.243s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.sh
+[59.244s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.dsv
+[59.245s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.bash
+[59.245s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.sh
+[59.246s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.zsh
+[59.247s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.dsv
+[59.247s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.dsv
+[59.248s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/ament_index/resource_index/packages/astra_camera_msgs
+[59.249s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport.cmake
+[59.250s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport-noconfig.cmake
+[59.251s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[59.251s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[59.252s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport.cmake
+[59.253s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[59.253s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport.cmake
+[59.254s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[59.255s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cppExport.cmake
+[59.256s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[59.256s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[59.257s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[59.258s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[59.259s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport.cmake
+[59.259s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[59.260s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport.cmake
+[59.261s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport-noconfig.cmake
+[59.261s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake-extras.cmake
+[59.262s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[59.263s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[59.263s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[59.264s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[59.265s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[59.265s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[59.266s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig.cmake
+[59.267s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig-version.cmake
+[59.267s] -- Installing: /home/sunrise/CAR_WS/install/astra_camera_msgs/share/astra_camera_msgs/package.xml
+[59.280s] Invoked command in '/home/sunrise/CAR_WS/build/astra_camera_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sunrise/CAR_WS/build/astra_camera_msgs

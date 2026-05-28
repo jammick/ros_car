@@ -1,0 +1,60 @@
+[6.155s] Invoking command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --install-scripts $base/lib/yahboomcar_ctrl --single-version-externally-managed install_data
+[7.001s] /home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[7.002s] !!
+[7.002s] 
+[7.002s]         ********************************************************************************
+[7.003s]         Usage of dash-separated 'script-dir' will not be supported in future
+[7.003s]         versions. Please use the underscore name 'script_dir' instead.
+[7.004s] 
+[7.004s]         This deprecation is overdue, please update your project and remove deprecated
+[7.005s]         calls to avoid build errors in the future.
+[7.005s] 
+[7.005s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[7.006s]         ********************************************************************************
+[7.006s] 
+[7.007s] !!
+[7.007s]   opt = self._enforce_underscore(opt, section)
+[7.326s] /home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.
+[7.327s] !!
+[7.327s] 
+[7.328s]         ********************************************************************************
+[7.328s]         Usage of dash-separated 'script-dir' will not be supported in future
+[7.328s]         versions. Please use the underscore name 'script_dir' instead.
+[7.329s]         (Affected: yahboomcar_ctrl).
+[7.329s] 
+[7.330s]         This deprecation is overdue, please update your project and remove deprecated
+[7.330s]         calls to avoid build errors in the future.
+[7.330s] 
+[7.331s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[7.331s]         ********************************************************************************
+[7.332s] 
+[7.332s] !!
+[7.333s]   opt = self._enforce_underscore(opt, section)
+[7.759s] running egg_info
+[7.864s] writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO
+[7.867s] writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt
+[7.868s] writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt
+[7.869s] writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt
+[7.870s] writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt
+[8.088s] reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'
+[8.098s] writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'
+[8.099s] running build
+[8.099s] running build_py
+[8.100s] copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl
+[8.101s] copying yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl
+[8.103s] running install
+[8.133s] running install_lib
+[8.239s] copying /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl
+[8.239s] copying /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl
+[8.242s] byte-compiling /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl/__init__.py to __init__.cpython-310.pyc
+[8.244s] byte-compiling /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl/keyboard_teleop.py to keyboard_teleop.cpython-310.pyc
+[8.250s] running install_data
+[8.251s] copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch
+[8.253s] copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages
+[8.253s] running install_egg_info
+[8.365s] removing '/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info' (and everything under it)
+[8.366s] Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info
+[8.372s] running install_scripts
+[9.143s] Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl
+[9.145s] writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'
+[9.388s] Invoked command in '/home/sunrise/CAR_WS/src/yahboomcar_ctrl' returned '0': PYTHONPATH=/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yahboomcar_ctrl build --build-base /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build install --record /home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log --install-scripts $base/lib/yahboomcar_ctrl --single-version-externally-managed install_data

@@ -1,0 +1,242 @@
+[0.000000] (-) TimerEvent: {}
+[0.001186] (r3plus_bringup) JobQueued: {'identifier': 'r3plus_bringup', 'dependencies': OrderedDict()}
+[0.002469] (yahboomcar_ctrl) JobQueued: {'identifier': 'yahboomcar_ctrl', 'dependencies': OrderedDict()}
+[0.003269] (r3plus_bringup) JobStarted: {'identifier': 'r3plus_bringup'}
+[0.060841] (yahboomcar_ctrl) JobStarted: {'identifier': 'yahboomcar_ctrl'}
+[0.099344] (-) TimerEvent: {}
+[0.200225] (-) TimerEvent: {}
+[0.301119] (-) TimerEvent: {}
+[0.402022] (-) TimerEvent: {}
+[0.502833] (-) TimerEvent: {}
+[0.603613] (-) TimerEvent: {}
+[0.704392] (-) TimerEvent: {}
+[0.805202] (-) TimerEvent: {}
+[0.905993] (-) TimerEvent: {}
+[1.006789] (-) TimerEvent: {}
+[1.107632] (-) TimerEvent: {}
+[1.208466] (-) TimerEvent: {}
+[1.309345] (-) TimerEvent: {}
+[1.410307] (-) TimerEvent: {}
+[1.511353] (-) TimerEvent: {}
+[1.612260] (-) TimerEvent: {}
+[1.713096] (-) TimerEvent: {}
+[1.813950] (-) TimerEvent: {}
+[1.914809] (-) TimerEvent: {}
+[2.015629] (-) TimerEvent: {}
+[2.116506] (-) TimerEvent: {}
+[2.217462] (-) TimerEvent: {}
+[2.318388] (-) TimerEvent: {}
+[2.419223] (-) TimerEvent: {}
+[2.520065] (-) TimerEvent: {}
+[2.620856] (-) TimerEvent: {}
+[2.721737] (-) TimerEvent: {}
+[2.822675] (-) TimerEvent: {}
+[2.924864] (-) TimerEvent: {}
+[3.025676] (-) TimerEvent: {}
+[3.126530] (-) TimerEvent: {}
+[3.227355] (-) TimerEvent: {}
+[3.328174] (-) TimerEvent: {}
+[3.429024] (-) TimerEvent: {}
+[3.529805] (-) TimerEvent: {}
+[3.630605] (-) TimerEvent: {}
+[3.731383] (-) TimerEvent: {}
+[3.832187] (-) TimerEvent: {}
+[3.933037] (-) TimerEvent: {}
+[4.033854] (-) TimerEvent: {}
+[4.134712] (-) TimerEvent: {}
+[4.235544] (-) TimerEvent: {}
+[4.336378] (-) TimerEvent: {}
+[4.437201] (-) TimerEvent: {}
+[4.538052] (-) TimerEvent: {}
+[4.638861] (-) TimerEvent: {}
+[4.739727] (-) TimerEvent: {}
+[4.840672] (-) TimerEvent: {}
+[4.941681] (-) TimerEvent: {}
+[5.042579] (-) TimerEvent: {}
+[5.143475] (-) TimerEvent: {}
+[5.244351] (-) TimerEvent: {}
+[5.345297] (-) TimerEvent: {}
+[5.446176] (-) TimerEvent: {}
+[5.547045] (-) TimerEvent: {}
+[5.647905] (-) TimerEvent: {}
+[5.748780] (-) TimerEvent: {}
+[5.849630] (-) TimerEvent: {}
+[5.950544] (-) TimerEvent: {}
+[6.051995] (-) TimerEvent: {}
+[6.152931] (-) TimerEvent: {}
+[6.253877] (-) TimerEvent: {}
+[6.354944] (-) TimerEvent: {}
+[6.456040] (-) TimerEvent: {}
+[6.557096] (r3plus_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/r3plus_bringup', 'build', '--build-base', '/home/sunrise/CAR_WS/build/r3plus_bringup/build', 'install', '--record', '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log', '--install-scripts', '$base/lib/r3plus_bringup', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/r3plus_bringup', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 55330 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'TROS_DISTRO': 'humble', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/home/sunrise/.local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/sunrise/.local/bin:/opt/tros/humble/bin:/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.local/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/tros/humble:/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/sunrise/CAR_WS/build/r3plus_bringup', 'SSH_CONNECTION': '192.168.3.116 55330 192.168.3.183 22', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/r3plus_bringup/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages:/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[6.561631] (-) TimerEvent: {}
+[6.575192] (yahboomcar_ctrl) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/yahboomcar_ctrl', 'build', '--build-base', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/build', 'install', '--record', '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log', '--install-scripts', '$base/lib/yahboomcar_ctrl', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/sunrise/CAR_WS/src/yahboomcar_ctrl', 'env': {'LANGUAGE': 'en_US.UTF-8', 'USER': 'sunrise', 'SSH_CLIENT': '192.168.3.116 55330 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:', 'MOTD_SHOWN': 'pam', 'HOME': '/home/sunrise', 'OLDPWD': '/home/sunrise', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'TROS_DISTRO': 'humble', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sunrise', '_': '/home/sunrise/.local/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/sunrise/.local/bin:/opt/tros/humble/bin:/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.local/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/tros/humble:/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl', 'SSH_CONNECTION': '192.168.3.116 55330 192.168.3.183 22', 'PYTHONPATH': '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/prefix_override:/home/sunrise/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[6.661841] (-) TimerEvent: {}
+[6.762705] (-) TimerEvent: {}
+[6.863569] (-) TimerEvent: {}
+[6.964399] (-) TimerEvent: {}
+[7.065227] (-) TimerEvent: {}
+[7.166070] (-) TimerEvent: {}
+[7.266956] (-) TimerEvent: {}
+[7.367860] (-) TimerEvent: {}
+[7.468756] (-) TimerEvent: {}
+[7.476380] (r3plus_bringup) StderrLine: {'line': b"/home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[7.477323] (r3plus_bringup) StderrLine: {'line': b'!!\n'}
+[7.477853] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.478309] (r3plus_bringup) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.478755] (r3plus_bringup) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[7.479190] (r3plus_bringup) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[7.479628] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.480063] (r3plus_bringup) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[7.480499] (r3plus_bringup) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[7.480937] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.481475] (r3plus_bringup) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[7.481969] (r3plus_bringup) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.482419] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.482853] (r3plus_bringup) StderrLine: {'line': b'!!\n'}
+[7.483278] (r3plus_bringup) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[7.496080] (yahboomcar_ctrl) StderrLine: {'line': b"/home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[7.496982] (yahboomcar_ctrl) StderrLine: {'line': b'!!\n'}
+[7.497492] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.497947] (yahboomcar_ctrl) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.498385] (yahboomcar_ctrl) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[7.498817] (yahboomcar_ctrl) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[7.499250] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.499676] (yahboomcar_ctrl) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[7.500101] (yahboomcar_ctrl) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[7.500526] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.500946] (yahboomcar_ctrl) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[7.501433] (yahboomcar_ctrl) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.501889] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.502317] (yahboomcar_ctrl) StderrLine: {'line': b'!!\n'}
+[7.502743] (yahboomcar_ctrl) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[7.568898] (-) TimerEvent: {}
+[7.669720] (-) TimerEvent: {}
+[7.770530] (-) TimerEvent: {}
+[7.818341] (r3plus_bringup) StderrLine: {'line': b"/home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[7.819142] (r3plus_bringup) StderrLine: {'line': b'!!\n'}
+[7.819676] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.820136] (r3plus_bringup) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.820576] (r3plus_bringup) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[7.821011] (r3plus_bringup) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[7.821510] (r3plus_bringup) StderrLine: {'line': b'        (Affected: r3plus_bringup).\n'}
+[7.821953] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.822383] (r3plus_bringup) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[7.822811] (r3plus_bringup) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[7.823234] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.823653] (r3plus_bringup) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[7.824072] (r3plus_bringup) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.824494] (r3plus_bringup) StderrLine: {'line': b'\n'}
+[7.824916] (r3plus_bringup) StderrLine: {'line': b'!!\n'}
+[7.825339] (r3plus_bringup) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[7.838624] (yahboomcar_ctrl) StderrLine: {'line': b"/home/sunrise/.local/lib/python3.10/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'script-dir' in 'develop' (setup.cfg), please use the underscore name 'script_dir' instead.\n"}
+[7.839444] (yahboomcar_ctrl) StderrLine: {'line': b'!!\n'}
+[7.840091] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.840676] (yahboomcar_ctrl) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.841220] (yahboomcar_ctrl) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[7.841819] (yahboomcar_ctrl) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[7.842332] (yahboomcar_ctrl) StderrLine: {'line': b'        (Affected: yahboomcar_ctrl).\n'}
+[7.842888] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.843368] (yahboomcar_ctrl) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[7.843844] (yahboomcar_ctrl) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[7.844310] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.844770] (yahboomcar_ctrl) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[7.845227] (yahboomcar_ctrl) StderrLine: {'line': b'        ********************************************************************************\n'}
+[7.845675] (yahboomcar_ctrl) StderrLine: {'line': b'\n'}
+[7.846115] (yahboomcar_ctrl) StderrLine: {'line': b'!!\n'}
+[7.846564] (yahboomcar_ctrl) StderrLine: {'line': b'  opt = self._enforce_underscore(opt, section)\n'}
+[7.870689] (-) TimerEvent: {}
+[7.971574] (-) TimerEvent: {}
+[8.072424] (-) TimerEvent: {}
+[8.173284] (-) TimerEvent: {}
+[8.274325] (r3plus_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[8.275174] (-) TimerEvent: {}
+[8.297463] (yahboomcar_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[8.375377] (-) TimerEvent: {}
+[8.385087] (r3plus_bringup) StdoutLine: {'line': b'creating ../../build/r3plus_bringup/r3plus_bringup.egg-info\n'}
+[8.385980] (r3plus_bringup) StdoutLine: {'line': b'writing ../../build/r3plus_bringup/r3plus_bringup.egg-info/PKG-INFO\n'}
+[8.388359] (r3plus_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/r3plus_bringup/r3plus_bringup.egg-info/dependency_links.txt\n'}
+[8.389555] (r3plus_bringup) StdoutLine: {'line': b'writing entry points to ../../build/r3plus_bringup/r3plus_bringup.egg-info/entry_points.txt\n'}
+[8.390579] (r3plus_bringup) StdoutLine: {'line': b'writing requirements to ../../build/r3plus_bringup/r3plus_bringup.egg-info/requires.txt\n'}
+[8.391245] (r3plus_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/r3plus_bringup/r3plus_bringup.egg-info/top_level.txt\n'}
+[8.392001] (r3plus_bringup) StdoutLine: {'line': b"writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'\n"}
+[8.409351] (yahboomcar_ctrl) StdoutLine: {'line': b'creating ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info\n'}
+[8.410253] (yahboomcar_ctrl) StdoutLine: {'line': b'writing ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/PKG-INFO\n'}
+[8.412777] (yahboomcar_ctrl) StdoutLine: {'line': b'writing dependency_links to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/dependency_links.txt\n'}
+[8.413964] (yahboomcar_ctrl) StdoutLine: {'line': b'writing entry points to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/entry_points.txt\n'}
+[8.415057] (yahboomcar_ctrl) StdoutLine: {'line': b'writing requirements to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/requires.txt\n'}
+[8.415739] (yahboomcar_ctrl) StdoutLine: {'line': b'writing top-level names to ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/top_level.txt\n'}
+[8.416495] (yahboomcar_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[8.475543] (-) TimerEvent: {}
+[8.576379] (-) TimerEvent: {}
+[8.620848] (r3plus_bringup) StdoutLine: {'line': b"reading manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'\n"}
+[8.628567] (r3plus_bringup) StdoutLine: {'line': b"writing manifest file '../../build/r3plus_bringup/r3plus_bringup.egg-info/SOURCES.txt'\n"}
+[8.629592] (r3plus_bringup) StdoutLine: {'line': b'running build\n'}
+[8.630329] (r3plus_bringup) StdoutLine: {'line': b'running build_py\n'}
+[8.631065] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup\n'}
+[8.632556] (r3plus_bringup) StdoutLine: {'line': b'copying r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup\n'}
+[8.633734] (r3plus_bringup) StdoutLine: {'line': b'copying r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup\n'}
+[8.635773] (r3plus_bringup) StdoutLine: {'line': b'running install\n'}
+[8.648909] (yahboomcar_ctrl) StdoutLine: {'line': b"reading manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[8.656552] (yahboomcar_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info/SOURCES.txt'\n"}
+[8.657533] (yahboomcar_ctrl) StdoutLine: {'line': b'running build\n'}
+[8.658296] (yahboomcar_ctrl) StdoutLine: {'line': b'running build_py\n'}
+[8.658992] (yahboomcar_ctrl) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[8.660432] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[8.661619] (yahboomcar_ctrl) StdoutLine: {'line': b'copying yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl\n'}
+[8.663592] (yahboomcar_ctrl) StdoutLine: {'line': b'running install\n'}
+[8.668966] (r3plus_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[8.676532] (-) TimerEvent: {}
+[8.696712] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_lib\n'}
+[8.776740] (-) TimerEvent: {}
+[8.785550] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup\n'}
+[8.786396] (r3plus_bringup) StdoutLine: {'line': b'copying /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup/__init__.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup\n'}
+[8.787056] (r3plus_bringup) StdoutLine: {'line': b'copying /home/sunrise/CAR_WS/build/r3plus_bringup/build/lib/r3plus_bringup/ackermann_driver.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup\n'}
+[8.790397] (r3plus_bringup) StdoutLine: {'line': b'byte-compiling /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup/__init__.py to __init__.cpython-310.pyc\n'}
+[8.791811] (r3plus_bringup) StdoutLine: {'line': b'byte-compiling /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup/ackermann_driver.py to ackermann_driver.cpython-310.pyc\n'}
+[8.801534] (r3plus_bringup) StdoutLine: {'line': b'running install_data\n'}
+[8.802831] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch\n'}
+[8.803586] (r3plus_bringup) StdoutLine: {'line': b'copying launch/bringup.launch.py -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/launch\n'}
+[8.804592] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config\n'}
+[8.805267] (r3plus_bringup) StdoutLine: {'line': b'copying config/r3plus.yaml -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/config\n'}
+[8.806221] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf\n'}
+[8.806826] (r3plus_bringup) StdoutLine: {'line': b'copying urdf/r3plus.urdf -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/r3plus_bringup/urdf\n'}
+[8.807800] (r3plus_bringup) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages\n'}
+[8.808749] (r3plus_bringup) StdoutLine: {'line': b'copying resource/r3plus_bringup -> /home/sunrise/CAR_WS/install/r3plus_bringup/share/ament_index/resource_index/packages\n'}
+[8.809418] (r3plus_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.814627] (yahboomcar_ctrl) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl\n'}
+[8.815445] (yahboomcar_ctrl) StdoutLine: {'line': b'copying /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl/__init__.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl\n'}
+[8.816157] (yahboomcar_ctrl) StdoutLine: {'line': b'copying /home/sunrise/CAR_WS/build/yahboomcar_ctrl/build/lib/yahboomcar_ctrl/keyboard_teleop.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl\n'}
+[8.819459] (yahboomcar_ctrl) StdoutLine: {'line': b'byte-compiling /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl/__init__.py to __init__.cpython-310.pyc\n'}
+[8.820966] (yahboomcar_ctrl) StdoutLine: {'line': b'byte-compiling /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl/keyboard_teleop.py to keyboard_teleop.cpython-310.pyc\n'}
+[8.825743] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_data\n'}
+[8.827133] (yahboomcar_ctrl) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[8.827934] (yahboomcar_ctrl) StdoutLine: {'line': b'copying launch/teleop.launch.py -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/yahboomcar_ctrl/launch\n'}
+[8.829040] (yahboomcar_ctrl) StdoutLine: {'line': b'creating /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages\n'}
+[8.830349] (yahboomcar_ctrl) StdoutLine: {'line': b'copying resource/yahboomcar_ctrl -> /home/sunrise/CAR_WS/install/yahboomcar_ctrl/share/ament_index/resource_index/packages\n'}
+[8.831015] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.876915] (-) TimerEvent: {}
+[8.928437] (r3plus_bringup) StdoutLine: {'line': b'Copying ../../build/r3plus_bringup/r3plus_bringup.egg-info to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/python3.10/site-packages/r3plus_bringup-1.0.0-py3.10.egg-info\n'}
+[8.933213] (r3plus_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[8.951352] (yahboomcar_ctrl) StdoutLine: {'line': b'Copying ../../build/yahboomcar_ctrl/yahboomcar_ctrl.egg-info to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages/yahboomcar_ctrl-1.0.0-py3.10.egg-info\n'}
+[8.956514] (yahboomcar_ctrl) StdoutLine: {'line': b'running install_scripts\n'}
+[8.977086] (-) TimerEvent: {}
+[9.077954] (-) TimerEvent: {}
+[9.178802] (-) TimerEvent: {}
+[9.279658] (-) TimerEvent: {}
+[9.380550] (-) TimerEvent: {}
+[9.481409] (-) TimerEvent: {}
+[9.582259] (-) TimerEvent: {}
+[9.683093] (-) TimerEvent: {}
+[9.740726] (r3plus_bringup) StdoutLine: {'line': b'Installing r3plus_driver script to /home/sunrise/CAR_WS/install/r3plus_bringup/lib/r3plus_bringup\n'}
+[9.742689] (r3plus_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/r3plus_bringup/install.log'\n"}
+[9.783267] (-) TimerEvent: {}
+[9.784076] (yahboomcar_ctrl) StdoutLine: {'line': b'Installing keyboard_teleop script to /home/sunrise/CAR_WS/install/yahboomcar_ctrl/lib/yahboomcar_ctrl\n'}
+[9.786003] (yahboomcar_ctrl) StdoutLine: {'line': b"writing list of installed files to '/home/sunrise/CAR_WS/build/yahboomcar_ctrl/install.log'\n"}
+[9.883512] (-) TimerEvent: {}
+[9.984507] (-) TimerEvent: {}
+[10.005181] (r3plus_bringup) CommandEnded: {'returncode': 0}
+[10.077754] (r3plus_bringup) JobEnded: {'identifier': 'r3plus_bringup', 'rc': 0}
+[10.084814] (-) TimerEvent: {}
+[10.085354] (yahboomcar_ctrl) CommandEnded: {'returncode': 0}
+[10.120502] (yahboomcar_ctrl) JobEnded: {'identifier': 'yahboomcar_ctrl', 'rc': 0}
+[10.123789] (-) EventReactorShutdown: {}
